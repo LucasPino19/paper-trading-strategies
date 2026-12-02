@@ -1,49 +1,17 @@
 {
   "initial_capital": 10000.0,
-  "cash": 3891.5647361680476,
+  "cash": 8240.917872556349,
   "open_positions": {
-    "TSLA": {
-      "ticker": "TSLA",
-      "entry_price": 385.4599914550781,
-      "shares": 6.199739725343945,
-      "entry_value": 2389.7516215547853,
-      "current_price": 413.7300109863281,
-      "peak_price": 413.7300109863281,
-      "volume_spiked": false,
-      "trading_days_held": 6,
-      "last_update_date": "2026-12-01",
-      "entry_date": "2026-11-24T04:01:05.910595",
-      "sps_score": 47.5820675015383,
-      "short_float_pct": 0,
-      "float_shares_m": 0,
-      "dtc": 0
-    },
-    "AMZN": {
-      "ticker": "AMZN",
-      "entry_price": 255.38999938964844,
-      "shares": 6.550084729575175,
-      "entry_value": 1672.8261350883497,
-      "current_price": 258.739990234375,
-      "peak_price": 258.739990234375,
-      "volume_spiked": false,
-      "trading_days_held": 6,
-      "last_update_date": "2026-12-01",
-      "entry_date": "2026-11-24T04:01:05.982141",
-      "sps_score": 25.68317909960479,
-      "short_float_pct": 0,
-      "float_shares_m": 0,
-      "dtc": 0
-    },
     "XOM": {
       "ticker": "XOM",
       "entry_price": 158.08,
       "shares": 10.550439387384454,
       "entry_value": 1667.8134583577346,
-      "current_price": 161.5,
-      "peak_price": 161.5,
+      "current_price": 164.25,
+      "peak_price": 164.25,
       "volume_spiked": false,
-      "trading_days_held": 4,
-      "last_update_date": "2026-12-01",
+      "trading_days_held": 5,
+      "last_update_date": "2026-12-02",
       "entry_date": "2026-11-26T01:54:05.679298",
       "sps_score": 2.6384638812923757,
       "short_float_pct": 0,
@@ -1195,6 +1163,50 @@
       "pnl": -72.97021713217146,
       "pnl_pct": -0.042201577476761246,
       "exit_reason": "Stop de tiempo: 7d \u2014 -4.2%"
+    },
+    {
+      "ticker": "TSLA",
+      "entry_price": 385.4599914550781,
+      "shares": 6.199739725343945,
+      "entry_value": 2389.7516215547853,
+      "current_price": 423.19000244140625,
+      "peak_price": 423.19000244140625,
+      "volume_spiked": false,
+      "trading_days_held": 7,
+      "last_update_date": "2026-12-02",
+      "entry_date": "2026-11-24T04:01:05.910595",
+      "sps_score": 47.5820675015383,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0,
+      "exit_price": 423.19000244140625,
+      "exit_date": "2026-12-02T15:14:28.172061",
+      "proceeds": 2623.6678695043875,
+      "pnl": 233.91624794960217,
+      "pnl_pct": 0.09788307949652734,
+      "exit_reason": "Stop de tiempo: 7d \u2014 +9.8%"
+    },
+    {
+      "ticker": "AMZN",
+      "entry_price": 255.38999938964844,
+      "shares": 6.550084729575175,
+      "entry_value": 1672.8261350883497,
+      "current_price": 263.4599914550781,
+      "peak_price": 263.4599914550781,
+      "volume_spiked": false,
+      "trading_days_held": 7,
+      "last_update_date": "2026-12-02",
+      "entry_date": "2026-11-24T04:01:05.982141",
+      "sps_score": 25.68317909960479,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0,
+      "exit_price": 263.4599914550781,
+      "exit_date": "2026-12-02T15:14:28.174095",
+      "proceeds": 1725.6852668839135,
+      "pnl": 52.859131795563826,
+      "pnl_pct": 0.03159870035912136,
+      "exit_reason": "Stop de tiempo: 7d \u2014 +3.2%"
     }
   ],
   "equity_history": [
@@ -1709,6 +1721,10 @@
     {
       "date": "2026-12-01",
       "equity": 9855.247940874173
+    },
+    {
+      "date": "2026-12-02",
+      "equity": 9973.827541934246
     }
   ]
 }
