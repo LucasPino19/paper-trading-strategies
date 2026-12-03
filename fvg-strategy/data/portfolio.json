@@ -1,17 +1,17 @@
 {
   "initial_capital": 10000.0,
-  "cash": 6796.4425879668315,
+  "cash": 4757.509811576782,
   "open_positions": {
     "AAPL": {
       "ticker": "AAPL",
       "entry_price": 342.55999755859375,
       "shares": 6.278935812432825,
       "entry_value": 2150.912236577555,
-      "current_price": 351.19000244140625,
+      "current_price": 344.510009765625,
       "peak_price": 358.5400085449219,
       "volume_spiked": false,
-      "trading_days_held": 7,
-      "last_update_date": "2026-12-02",
+      "trading_days_held": 8,
+      "last_update_date": "2026-12-03",
       "entry_date": "2026-11-20T21:24:51.425747",
       "sps_score": 6.959874566944799,
       "short_float_pct": 0,
@@ -23,13 +23,29 @@
       "entry_price": 172.47000122070312,
       "shares": 11.884273279890182,
       "entry_value": 2049.680627089829,
-      "current_price": 172.02000427246094,
-      "peak_price": 173.22999572753906,
+      "current_price": 173.50999450683594,
+      "peak_price": 173.50999450683594,
       "volume_spiked": false,
-      "trading_days_held": 6,
-      "last_update_date": "2026-12-02",
+      "trading_days_held": 7,
+      "last_update_date": "2026-12-03",
       "entry_date": "2026-11-24T23:11:08.826480",
       "sps_score": 0.6664941470387266,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0
+    },
+    "AMD": {
+      "ticker": "AMD",
+      "entry_price": 485.07000732421875,
+      "shares": 4.203378369314917,
+      "entry_value": 2038.9327763900494,
+      "current_price": 485.07000732421875,
+      "peak_price": 485.07000732421875,
+      "volume_spiked": false,
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-03",
+      "entry_date": "2026-12-03T15:59:20.167119",
+      "sps_score": 79.79217773369355,
       "short_float_pct": 0,
       "float_shares_m": 0,
       "dtc": 0
@@ -1471,6 +1487,10 @@
     {
       "date": "2026-12-02",
       "equity": 11045.87481164635
+    },
+    {
+      "date": "2026-12-03",
+      "equity": 11021.63901753728
     }
   ]
 }
