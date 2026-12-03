@@ -1,17 +1,17 @@
 {
   "initial_capital": 10000.0,
-  "cash": 5685.157968679732,
+  "cash": 3979.6105780758126,
   "open_positions": {
     "GOOGL": {
       "ticker": "GOOGL",
       "entry_price": 282.1,
       "shares": 4.672002379711611,
       "entry_value": 1317.9718713166455,
-      "current_price": 299.9800109863281,
+      "current_price": 291.0799865722656,
       "peak_price": 299.9800109863281,
       "volume_spiked": false,
-      "trading_days_held": 6,
-      "last_update_date": "2026-12-02",
+      "trading_days_held": 7,
+      "last_update_date": "2026-12-03",
       "entry_date": "2026-11-24T01:48:31.568252",
       "sps_score": 14.124456561779517,
       "short_float_pct": 0,
@@ -23,13 +23,29 @@
       "entry_price": 67.91999816894531,
       "shares": 21.224705346290726,
       "entry_value": 1441.5819482564698,
-      "current_price": 73.83000183105469,
-      "peak_price": 73.83000183105469,
+      "current_price": 74.09500122070312,
+      "peak_price": 74.09500122070312,
       "volume_spiked": false,
-      "trading_days_held": 3,
-      "last_update_date": "2026-12-02",
+      "trading_days_held": 4,
+      "last_update_date": "2026-12-03",
       "entry_date": "2026-11-27T22:52:20.305032",
       "sps_score": 61.297004239938836,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0
+    },
+    "ARM": {
+      "ticker": "ARM",
+      "entry_price": 184.07000732421875,
+      "shares": 9.265753912856582,
+      "entry_value": 1705.5473906039197,
+      "current_price": 184.07000732421875,
+      "peak_price": 184.07000732421875,
+      "volume_spiked": false,
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-03",
+      "entry_date": "2026-12-03T16:46:57.316927",
+      "sps_score": 70.28208486430935,
       "short_float_pct": 0,
       "float_shares_m": 0,
       "dtc": 0
@@ -1295,6 +1311,10 @@
     {
       "date": "2026-12-02",
       "equity": 8653.685328454012
+    },
+    {
+      "date": "2026-12-03",
+      "equity": 8617.728927174256
     }
   ]
 }
