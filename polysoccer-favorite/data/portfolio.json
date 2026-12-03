@@ -2,45 +2,6 @@
   "initial_capital": 10000.0,
   "cash": 0.0,
   "open_positions": {
-    "0x5439899c63e831c3e5cd5cdc7fd452486bb46036dd66329cdb588b2448bdec2d": {
-      "ticker": "[YES] Virginia Tech vs. Miami (FL)",
-      "direction": "YES",
-      "condition_id": "0x5439899c63e831c3e5cd5cdc7fd452486bb46036dd66329cdb588b2448bdec2d",
-      "entry_price": 0.765,
-      "shares": 2588.725751081042,
-      "entry_value": 1980.3751995769971,
-      "current_price": 0.765,
-      "peak_price": 0.765,
-      "entry_date": "2026-11-22T02:42:43.763321",
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-02"
-    },
-    "0x435b2c6481af246af6f219d8b968f0733a6050ebe3fc8c087bc58af1cac0681b": {
-      "ticker": "[YES] Clippers vs. Mavericks",
-      "direction": "YES",
-      "condition_id": "0x435b2c6481af246af6f219d8b968f0733a6050ebe3fc8c087bc58af1cac0681b",
-      "entry_price": 0.645,
-      "shares": 3070.3491466310034,
-      "entry_value": 1980.3751995769971,
-      "current_price": 0.645,
-      "peak_price": 0.645,
-      "entry_date": "2026-11-22T02:42:43.763321",
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-02"
-    },
-    "0x1db3fa719c3f5b29ce86debe00b52e53fac73e355e5b12b9aa2eacf3a1bd6f9c": {
-      "ticker": "[YES] Arizona vs. Kansas State",
-      "direction": "YES",
-      "condition_id": "0x1db3fa719c3f5b29ce86debe00b52e53fac73e355e5b12b9aa2eacf3a1bd6f9c",
-      "entry_price": 0.605,
-      "shares": 3273.347437317351,
-      "entry_value": 1980.3751995769971,
-      "current_price": 0.605,
-      "peak_price": 0.605,
-      "entry_date": "2026-11-22T02:42:43.763321",
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-02"
-    },
     "0xff071d6a70d0f20a676cb8fadd55e0569d20f5b8a0789c4bd771919852285e93": {
       "ticker": "[YES] Exact Score: Any Other Score?",
       "direction": "YES",
@@ -51,8 +12,8 @@
       "current_price": 0.755,
       "peak_price": 0.755,
       "entry_date": "2026-11-23T03:17:32.927930",
-      "trading_days_held": 8,
-      "last_update_date": "2026-12-02"
+      "trading_days_held": 9,
+      "last_update_date": "2026-12-03"
     },
     "0x13aa6f3ff3fdc35f40bec722e7c07e6961a3eb72b51bb99d8cf12a6fc6d7206d": {
       "ticker": "[YES] Exact Score: Any Other Score?",
@@ -64,8 +25,47 @@
       "current_price": 0.76,
       "peak_price": 0.76,
       "entry_date": "2026-11-23T03:17:32.927930",
-      "trading_days_held": 8,
-      "last_update_date": "2026-12-02"
+      "trading_days_held": 9,
+      "last_update_date": "2026-12-03"
+    },
+    "0x0104592f4e1d72718ace7c93561a966bdc000000000000000000000000000000": {
+      "ticker": "[YES] Dota 2: Team Resilience vs CyberHero (",
+      "direction": "YES",
+      "condition_id": "0x0104592f4e1d72718ace7c93561a966bdc000000000000000000000000000000",
+      "entry_price": 0.61,
+      "shares": 3246.516720618028,
+      "entry_value": 1980.3751995769971,
+      "current_price": 0.61,
+      "peak_price": 0.61,
+      "entry_date": "2026-12-03T21:52:58.664284",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-03"
+    },
+    "0xf0349656e014a0b0f6186536055ab0aca94b2cc3d7c015ecd44eee312483643b": {
+      "ticker": "[YES] Cavaliers vs. Bulls",
+      "direction": "YES",
+      "condition_id": "0xf0349656e014a0b0f6186536055ab0aca94b2cc3d7c015ecd44eee312483643b",
+      "entry_price": 0.615,
+      "shares": 3220.1222757349547,
+      "entry_value": 1980.3751995769971,
+      "current_price": 0.615,
+      "peak_price": 0.615,
+      "entry_date": "2026-12-03T21:52:58.664284",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-03"
+    },
+    "0x01a58da09fb7f52482d1b0debd2d647580000000000000000000000000000000": {
+      "ticker": "[YES] Counter-Strike: G2 vs Legacy (BO3) - P",
+      "direction": "YES",
+      "condition_id": "0x01a58da09fb7f52482d1b0debd2d647580000000000000000000000000000000",
+      "entry_price": 0.615,
+      "shares": 3220.1222757349547,
+      "entry_value": 1980.3751995769971,
+      "current_price": 0.615,
+      "peak_price": 0.615,
+      "entry_date": "2026-12-03T21:52:58.664284",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-03"
     }
   },
   "closed_trades": [
@@ -1173,6 +1173,45 @@
       "exit_date": "2026-11-23T03:17:32.927916",
       "exit_reason": "Max hold (10d)",
       "trading_days_held": 10
+    },
+    {
+      "ticker": "[YES] Virginia Tech vs. Miami (FL)",
+      "entry_price": 0.765,
+      "exit_price": 0.765,
+      "shares": 2588.725751081042,
+      "entry_value": 1980.3751995769971,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "entry_date": "2026-11-22T02:42:43.763321",
+      "exit_date": "2026-12-03T21:52:58.664258",
+      "exit_reason": "Max hold (10d)",
+      "trading_days_held": 10
+    },
+    {
+      "ticker": "[YES] Clippers vs. Mavericks",
+      "entry_price": 0.645,
+      "exit_price": 0.645,
+      "shares": 3070.3491466310034,
+      "entry_value": 1980.3751995769971,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "entry_date": "2026-11-22T02:42:43.763321",
+      "exit_date": "2026-12-03T21:52:58.664266",
+      "exit_reason": "Max hold (10d)",
+      "trading_days_held": 10
+    },
+    {
+      "ticker": "[YES] Arizona vs. Kansas State",
+      "entry_price": 0.605,
+      "exit_price": 0.605,
+      "shares": 3273.347437317351,
+      "entry_value": 1980.3751995769971,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "entry_date": "2026-11-22T02:42:43.763321",
+      "exit_date": "2026-12-03T21:52:58.664272",
+      "exit_reason": "Max hold (10d)",
+      "trading_days_held": 10
     }
   ],
   "equity_history": [
@@ -1894,6 +1933,10 @@
     },
     {
       "date": "2026-12-02",
+      "equity": 9901.875997884985
+    },
+    {
+      "date": "2026-12-03",
       "equity": 9901.875997884985
     }
   ]
