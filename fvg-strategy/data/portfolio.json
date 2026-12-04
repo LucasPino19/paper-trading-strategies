@@ -1,17 +1,17 @@
 {
   "initial_capital": 10000.0,
-  "cash": 4757.509811576782,
+  "cash": 6653.82199068244,
   "open_positions": {
     "AAPL": {
       "ticker": "AAPL",
       "entry_price": 342.55999755859375,
       "shares": 6.278935812432825,
       "entry_value": 2150.912236577555,
-      "current_price": 344.510009765625,
+      "current_price": 345.8699951171875,
       "peak_price": 358.5400085449219,
       "volume_spiked": false,
-      "trading_days_held": 8,
-      "last_update_date": "2026-12-03",
+      "trading_days_held": 9,
+      "last_update_date": "2026-12-04",
       "entry_date": "2026-11-20T21:24:51.425747",
       "sps_score": 6.959874566944799,
       "short_float_pct": 0,
@@ -23,29 +23,13 @@
       "entry_price": 172.47000122070312,
       "shares": 11.884273279890182,
       "entry_value": 2049.680627089829,
-      "current_price": 173.50999450683594,
-      "peak_price": 173.50999450683594,
+      "current_price": 175.8800048828125,
+      "peak_price": 175.8800048828125,
       "volume_spiked": false,
-      "trading_days_held": 7,
-      "last_update_date": "2026-12-03",
+      "trading_days_held": 8,
+      "last_update_date": "2026-12-04",
       "entry_date": "2026-11-24T23:11:08.826480",
       "sps_score": 0.6664941470387266,
-      "short_float_pct": 0,
-      "float_shares_m": 0,
-      "dtc": 0
-    },
-    "AMD": {
-      "ticker": "AMD",
-      "entry_price": 485.07000732421875,
-      "shares": 4.203378369314917,
-      "entry_value": 2038.9327763900494,
-      "current_price": 485.07000732421875,
-      "peak_price": 485.07000732421875,
-      "volume_spiked": false,
-      "trading_days_held": 1,
-      "last_update_date": "2026-12-03",
-      "entry_date": "2026-12-03T15:59:20.167119",
-      "sps_score": 79.79217773369355,
       "short_float_pct": 0,
       "float_shares_m": 0,
       "dtc": 0
@@ -953,6 +937,28 @@
       "pnl": 47.772039219398266,
       "pnl_pct": 0.02429808575717126,
       "exit_reason": "Stop de tiempo: 10d \u2014 +2.4%"
+    },
+    {
+      "ticker": "AMD",
+      "entry_price": 485.07000732421875,
+      "shares": 4.203378369314917,
+      "entry_value": 2038.9327763900494,
+      "current_price": 451.1400146484375,
+      "peak_price": 485.07000732421875,
+      "volume_spiked": false,
+      "trading_days_held": 2,
+      "last_update_date": "2026-12-04",
+      "entry_date": "2026-12-03T15:59:20.167119",
+      "sps_score": 79.79217773369355,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0,
+      "exit_price": 451.1400146484375,
+      "exit_date": "2026-12-04T21:33:01.794235",
+      "proceeds": 1896.3121791056572,
+      "pnl": -142.62059728439226,
+      "pnl_pct": -0.06994865104719315,
+      "exit_reason": "Stop loss: -7.0%"
     }
   ],
   "equity_history": [
@@ -1491,6 +1497,10 @@
     {
       "date": "2026-12-03",
       "equity": 11021.63901753728
+    },
+    {
+      "date": "2026-12-04",
+      "equity": 10915.72353196548
     }
   ]
 }
