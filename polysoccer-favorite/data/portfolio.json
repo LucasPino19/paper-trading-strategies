@@ -2,32 +2,6 @@
   "initial_capital": 10000.0,
   "cash": 0.0,
   "open_positions": {
-    "0xff071d6a70d0f20a676cb8fadd55e0569d20f5b8a0789c4bd771919852285e93": {
-      "ticker": "[YES] Exact Score: Any Other Score?",
-      "direction": "YES",
-      "condition_id": "0xff071d6a70d0f20a676cb8fadd55e0569d20f5b8a0789c4bd771919852285e93",
-      "entry_price": 0.755,
-      "shares": 2623.013509373506,
-      "entry_value": 1980.3751995769971,
-      "current_price": 0.755,
-      "peak_price": 0.755,
-      "entry_date": "2026-11-23T03:17:32.927930",
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-03"
-    },
-    "0x13aa6f3ff3fdc35f40bec722e7c07e6961a3eb72b51bb99d8cf12a6fc6d7206d": {
-      "ticker": "[YES] Exact Score: Any Other Score?",
-      "direction": "YES",
-      "condition_id": "0x13aa6f3ff3fdc35f40bec722e7c07e6961a3eb72b51bb99d8cf12a6fc6d7206d",
-      "entry_price": 0.76,
-      "shares": 2605.756841548678,
-      "entry_value": 1980.3751995769953,
-      "current_price": 0.76,
-      "peak_price": 0.76,
-      "entry_date": "2026-11-23T03:17:32.927930",
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-03"
-    },
     "0x0104592f4e1d72718ace7c93561a966bdc000000000000000000000000000000": {
       "ticker": "[YES] Dota 2: Team Resilience vs CyberHero (",
       "direction": "YES",
@@ -38,8 +12,8 @@
       "current_price": 0.61,
       "peak_price": 0.61,
       "entry_date": "2026-12-03T21:52:58.664284",
-      "trading_days_held": 0,
-      "last_update_date": "2026-12-03"
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-04"
     },
     "0xf0349656e014a0b0f6186536055ab0aca94b2cc3d7c015ecd44eee312483643b": {
       "ticker": "[YES] Cavaliers vs. Bulls",
@@ -51,8 +25,8 @@
       "current_price": 0.615,
       "peak_price": 0.615,
       "entry_date": "2026-12-03T21:52:58.664284",
-      "trading_days_held": 0,
-      "last_update_date": "2026-12-03"
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-04"
     },
     "0x01a58da09fb7f52482d1b0debd2d647580000000000000000000000000000000": {
       "ticker": "[YES] Counter-Strike: G2 vs Legacy (BO3) - P",
@@ -64,8 +38,34 @@
       "current_price": 0.615,
       "peak_price": 0.615,
       "entry_date": "2026-12-03T21:52:58.664284",
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-04"
+    },
+    "0x01716b5756c0627950421cb1f0b627d110000000000000000000000000000000": {
+      "ticker": "[YES] Counter-Strike: Astralis vs BB Team - ",
+      "direction": "YES",
+      "condition_id": "0x01716b5756c0627950421cb1f0b627d110000000000000000000000000000000",
+      "entry_price": 0.785,
+      "shares": 2522.7709548751554,
+      "entry_value": 1980.3751995769971,
+      "current_price": 0.785,
+      "peak_price": 0.785,
+      "entry_date": "2026-12-04T11:19:59.072323",
       "trading_days_held": 0,
-      "last_update_date": "2026-12-03"
+      "last_update_date": "2026-12-04"
+    },
+    "0x01a343dca36f0ffeb36000d1a94777ad44000000000000000000000000000000": {
+      "ticker": "[YES] Map Handicap: TS (-1.5) vs FUT Esports",
+      "direction": "YES",
+      "condition_id": "0x01a343dca36f0ffeb36000d1a94777ad44000000000000000000000000000000",
+      "entry_price": 0.715,
+      "shares": 2769.7555238839095,
+      "entry_value": 1980.3751995769953,
+      "current_price": 0.715,
+      "peak_price": 0.715,
+      "entry_date": "2026-12-04T11:19:59.072323",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-04"
     }
   },
   "closed_trades": [
@@ -1212,6 +1212,32 @@
       "exit_date": "2026-12-03T21:52:58.664272",
       "exit_reason": "Max hold (10d)",
       "trading_days_held": 10
+    },
+    {
+      "ticker": "[YES] Exact Score: Any Other Score?",
+      "entry_price": 0.755,
+      "exit_price": 0.755,
+      "shares": 2623.013509373506,
+      "entry_value": 1980.3751995769971,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "entry_date": "2026-11-23T03:17:32.927930",
+      "exit_date": "2026-12-04T11:19:59.072294",
+      "exit_reason": "Max hold (10d)",
+      "trading_days_held": 10
+    },
+    {
+      "ticker": "[YES] Exact Score: Any Other Score?",
+      "entry_price": 0.76,
+      "exit_price": 0.76,
+      "shares": 2605.756841548678,
+      "entry_value": 1980.3751995769953,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "entry_date": "2026-11-23T03:17:32.927930",
+      "exit_date": "2026-12-04T11:19:59.072305",
+      "exit_reason": "Max hold (10d)",
+      "trading_days_held": 10
     }
   ],
   "equity_history": [
@@ -1937,6 +1963,10 @@
     },
     {
       "date": "2026-12-03",
+      "equity": 9901.875997884985
+    },
+    {
+      "date": "2026-12-04",
       "equity": 9901.875997884985
     }
   ]
