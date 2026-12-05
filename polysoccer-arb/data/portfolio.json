@@ -1,46 +1,7 @@
 {
   "initial_capital": 10000.0,
-  "cash": 0.0,
+  "cash": 6899.717846662124,
   "open_positions": {
-    "0x0b701a510fe36844eb7a9839839b98dead384780e20b9504efcad1ab4b5b79af": {
-      "ticker": "[YES] Will Borussia Dortmund win the 2026-27",
-      "direction": "YES",
-      "condition_id": "0x0b701a510fe36844eb7a9839839b98dead384780e20b9504efcad1ab4b5b79af",
-      "entry_price": 0.0115,
-      "shares": 199991.82164238044,
-      "entry_value": 2299.905948887375,
-      "current_price": 0.0115,
-      "peak_price": 0.0115,
-      "entry_date": "2026-11-25T05:23:07.774558",
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-04"
-    },
-    "0xd961e85c58d27699749eaa069e629519e2f4af701a7c2a02a486dca77e101fdc": {
-      "ticker": "[YES] Will Manchester City win the 2026-27 U",
-      "direction": "YES",
-      "condition_id": "0xd961e85c58d27699749eaa069e629519e2f4af701a7c2a02a486dca77e101fdc",
-      "entry_price": 0.0445,
-      "shares": 51683.27975027809,
-      "entry_value": 2299.905948887375,
-      "current_price": 0.0445,
-      "peak_price": 0.0445,
-      "entry_date": "2026-11-25T05:23:07.774558",
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-04"
-    },
-    "0xa23467e95abf6544819a9dcb90b7719846aacf300b991ea07204e1f1649097cb": {
-      "ticker": "[NO] Will Barcelona win the 2026-27 UEFA Ch",
-      "direction": "NO",
-      "condition_id": "0xa23467e95abf6544819a9dcb90b7719846aacf300b991ea07204e1f1649097cb",
-      "entry_price": 0.795,
-      "shares": 2892.9634577199686,
-      "entry_value": 2299.905948887375,
-      "current_price": 0.795,
-      "peak_price": 0.795,
-      "entry_date": "2026-11-25T05:23:07.774558",
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-04"
-    },
     "0x67a633090f9ce7993fe2e310a591444f5a9e1ba74f60b9674ecaf7c42a0c7905": {
       "ticker": "[YES] Will Liverpool win the 2026-27 UEFA Ch",
       "direction": "YES",
@@ -51,8 +12,8 @@
       "current_price": 0.0505,
       "peak_price": 0.0505,
       "entry_date": "2026-11-26T04:56:44.870680",
-      "trading_days_held": 8,
-      "last_update_date": "2026-12-04"
+      "trading_days_held": 9,
+      "last_update_date": "2026-12-05"
     },
     "0x3f67a0bbef53b112984c3fe112b98ade275b2f7aa7e3c44e7bc61ff0ed55d899": {
       "ticker": "[YES] Will Real Madrid win the 2026-27 UEFA ",
@@ -64,8 +25,8 @@
       "current_price": 0.165,
       "peak_price": 0.165,
       "entry_date": "2026-12-04T11:29:47.359021",
-      "trading_days_held": 0,
-      "last_update_date": "2026-12-04"
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-05"
     }
   },
   "closed_trades": [
@@ -469,6 +430,45 @@
       "pnl_pct": 0.0,
       "entry_date": "2026-11-13T03:21:29.322008",
       "exit_date": "2026-11-23T03:40:16.877269",
+      "exit_reason": "Max hold (10d)",
+      "trading_days_held": 10
+    },
+    {
+      "ticker": "[YES] Will Borussia Dortmund win the 2026-27",
+      "entry_price": 0.0115,
+      "exit_price": 0.0115,
+      "shares": 199991.82164238044,
+      "entry_value": 2299.905948887375,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "entry_date": "2026-11-25T05:23:07.774558",
+      "exit_date": "2026-12-05T04:13:30.555680",
+      "exit_reason": "Max hold (10d)",
+      "trading_days_held": 10
+    },
+    {
+      "ticker": "[YES] Will Manchester City win the 2026-27 U",
+      "entry_price": 0.0445,
+      "exit_price": 0.0445,
+      "shares": 51683.27975027809,
+      "entry_value": 2299.905948887375,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "entry_date": "2026-11-25T05:23:07.774558",
+      "exit_date": "2026-12-05T04:13:30.555694",
+      "exit_reason": "Max hold (10d)",
+      "trading_days_held": 10
+    },
+    {
+      "ticker": "[NO] Will Barcelona win the 2026-27 UEFA Ch",
+      "entry_price": 0.795,
+      "exit_price": 0.795,
+      "shares": 2892.9634577199686,
+      "entry_value": 2299.905948887375,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "entry_date": "2026-11-25T05:23:07.774558",
+      "exit_date": "2026-12-05T04:13:30.555701",
       "exit_reason": "Max hold (10d)",
       "trading_days_held": 10
     }
@@ -1009,6 +1009,10 @@
     {
       "date": "2026-12-04",
       "equity": 11499.52974443687
+    },
+    {
+      "date": "2026-12-05",
+      "equity": 11499.529744436872
     }
   ]
 }
