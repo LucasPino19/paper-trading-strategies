@@ -8,11 +8,11 @@
       "entry_price": 1.38e-06,
       "shares": 3114765347.491107,
       "entry_value": 11944.703994791154,
-      "current_price": 1.49e-06,
+      "current_price": 1.51e-06,
       "peak_price": 1.56e-06,
       "entry_date": "2026-11-23T02:41:37.425038",
-      "trading_days_held": 11,
-      "last_update_date": "2026-12-04",
+      "trading_days_held": 12,
+      "last_update_date": "2026-12-05",
       "momentum_7d": 15.4482
     },
     "pudgy-penguins": {
@@ -21,11 +21,11 @@
       "entry_price": 0.0043784,
       "shares": 1059976.3310254316,
       "entry_value": 4641.00036776175,
-      "current_price": 0.00389394,
+      "current_price": 0.00339725,
       "peak_price": 0.0045083,
       "entry_date": "2026-11-30T03:22:44.114772",
-      "trading_days_held": 4,
-      "last_update_date": "2026-12-04",
+      "trading_days_held": 5,
+      "last_update_date": "2026-12-05",
       "momentum_7d": 3.1206
     },
     "dogwifcoin": {
@@ -34,11 +34,11 @@
       "entry_price": 0.138705,
       "shares": 33459.50302989618,
       "entry_value": 4641.00036776175,
-      "current_price": 0.137746,
+      "current_price": 0.113505,
       "peak_price": 0.139624,
       "entry_date": "2026-11-30T03:22:44.114772",
-      "trading_days_held": 4,
-      "last_update_date": "2026-12-04",
+      "trading_days_held": 5,
+      "last_update_date": "2026-12-05",
       "momentum_7d": 15.6578
     },
     "cash-cat": {
@@ -50,8 +50,8 @@
       "current_price": 0.053124,
       "peak_price": 0.058975,
       "entry_date": "2026-11-30T03:22:44.114772",
-      "trading_days_held": 4,
-      "last_update_date": "2026-12-04",
+      "trading_days_held": 5,
+      "last_update_date": "2026-12-05",
       "momentum_7d": 26.9182
     },
     "comedian": {
@@ -63,8 +63,8 @@
       "current_price": 0.051649,
       "peak_price": 0.056212,
       "entry_date": "2026-11-30T03:22:44.114772",
-      "trading_days_held": 4,
-      "last_update_date": "2026-12-04",
+      "trading_days_held": 5,
+      "last_update_date": "2026-12-05",
       "momentum_7d": 20.8093
     }
   },
@@ -1812,6 +1812,10 @@
     {
       "date": "2026-12-04",
       "equity": 22604.71413545049
+    },
+    {
+      "date": "2026-12-05",
+      "equity": 21329.437985595574
     }
   ],
   "last_rebalance": "2026-48"
