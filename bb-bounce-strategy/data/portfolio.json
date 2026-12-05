@@ -1,24 +1,7 @@
 {
   "initial_capital": 10000.0,
-  "cash": 7326.033049739092,
-  "open_positions": {
-    "MSFT": {
-      "ticker": "MSFT",
-      "entry_price": 492.5,
-      "shares": 4.476440173315332,
-      "entry_value": 2204.646785357801,
-      "current_price": 467.1099853515625,
-      "peak_price": 496.1300048828125,
-      "volume_spiked": false,
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-04",
-      "entry_date": "2026-11-24T05:27:07.741167",
-      "sps_score": 35.01517114116065,
-      "short_float_pct": 0,
-      "float_shares_m": 0,
-      "dtc": 0
-    }
-  },
+  "cash": 9340.431127730992,
+  "open_positions": {},
   "closed_trades": [
     {
       "ticker": "AMZN",
@@ -371,6 +354,28 @@
       "pnl": -9.552496593485557,
       "pnl_pct": -0.0043590646391659,
       "exit_reason": "Stop de tiempo: 15d \u2014 -0.4%"
+    },
+    {
+      "ticker": "MSFT",
+      "entry_price": 492.5,
+      "shares": 4.476440173315332,
+      "entry_value": 2204.646785357801,
+      "current_price": 450.0,
+      "peak_price": 496.1300048828125,
+      "volume_spiked": false,
+      "trading_days_held": 10,
+      "last_update_date": "2026-12-05",
+      "entry_date": "2026-11-24T05:27:07.741167",
+      "sps_score": 35.01517114116065,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0,
+      "exit_price": 450.0,
+      "exit_date": "2026-12-05T02:59:40.367249",
+      "proceeds": 2014.3980779918995,
+      "pnl": -190.2487073659015,
+      "pnl_pct": -0.08629441624365478,
+      "exit_reason": "Stop loss: -8.6%"
     }
   ],
   "equity_history": [
@@ -901,6 +906,10 @@
     {
       "date": "2026-12-04",
       "equity": 9417.022953523563
+    },
+    {
+      "date": "2026-12-05",
+      "equity": 9340.431127730992
     }
   ]
 }
