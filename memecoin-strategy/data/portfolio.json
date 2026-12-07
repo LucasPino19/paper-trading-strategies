@@ -2,70 +2,70 @@
   "initial_capital": 10000.0,
   "cash": 0.0,
   "open_positions": {
-    "ape-and-pepe": {
-      "ticker": "APEPE",
-      "name": "Ape and Pepe",
-      "entry_price": 1.38e-06,
-      "shares": 3114765347.491107,
-      "entry_value": 11944.703994791154,
-      "current_price": 1.48e-06,
-      "peak_price": 1.56e-06,
-      "entry_date": "2026-11-23T02:41:37.425038",
-      "trading_days_held": 13,
-      "last_update_date": "2026-12-06",
-      "momentum_7d": 15.4482
+    "cheems-token": {
+      "ticker": "CHEEMS",
+      "name": "Cheems Token",
+      "entry_price": 3.60336e-07,
+      "shares": 11963426609.340773,
+      "entry_value": 4310.853290703417,
+      "current_price": 3.60336e-07,
+      "peak_price": 3.60336e-07,
+      "entry_date": "2026-12-07T03:24:08.044413",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-07",
+      "momentum_7d": 32.5493
     },
-    "pudgy-penguins": {
-      "ticker": "PENGU",
-      "name": "Pudgy Penguins",
-      "entry_price": 0.0043784,
-      "shares": 1059976.3310254316,
-      "entry_value": 4641.00036776175,
-      "current_price": 0.00338162,
-      "peak_price": 0.0045083,
-      "entry_date": "2026-11-30T03:22:44.114772",
-      "trading_days_held": 6,
-      "last_update_date": "2026-12-06",
-      "momentum_7d": 3.1206
+    "pepe": {
+      "ticker": "PEPE",
+      "name": "Pepe",
+      "entry_price": 3.54e-06,
+      "shares": 1217755166.865372,
+      "entry_value": 4310.853290703417,
+      "current_price": 3.54e-06,
+      "peak_price": 3.54e-06,
+      "entry_date": "2026-12-07T03:24:08.044413",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-07",
+      "momentum_7d": 0.7433
     },
-    "dogwifcoin": {
-      "ticker": "WIF",
-      "name": "dogwifhat",
-      "entry_price": 0.138705,
-      "shares": 33459.50302989618,
-      "entry_value": 4641.00036776175,
-      "current_price": 0.121682,
-      "peak_price": 0.139624,
-      "entry_date": "2026-11-30T03:22:44.114772",
-      "trading_days_held": 6,
-      "last_update_date": "2026-12-06",
-      "momentum_7d": 15.6578
+    "official-trump": {
+      "ticker": "TRUMP",
+      "name": "Official Trump",
+      "entry_price": 0.737932,
+      "shares": 5841.8028906503805,
+      "entry_value": 4310.853290703417,
+      "current_price": 0.737932,
+      "peak_price": 0.737932,
+      "entry_date": "2026-12-07T03:24:08.044413",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-07",
+      "momentum_7d": 6.0082
     },
-    "cash-cat": {
-      "ticker": "CASHCAT",
-      "name": "Cash Cat",
-      "entry_price": 0.055209,
-      "shares": 84062.3877947753,
-      "entry_value": 4641.00036776175,
-      "current_price": 0.053124,
-      "peak_price": 0.058975,
-      "entry_date": "2026-11-30T03:22:44.114772",
-      "trading_days_held": 6,
-      "last_update_date": "2026-12-06",
-      "momentum_7d": 26.9182
+    "bianrensheng": {
+      "ticker": "\u5e01\u5b89\u4eba\u751f",
+      "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+      "entry_price": 0.473424,
+      "shares": 9105.692340699705,
+      "entry_value": 4310.853290703417,
+      "current_price": 0.473424,
+      "peak_price": 0.473424,
+      "entry_date": "2026-12-07T03:24:08.044413",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-07",
+      "momentum_7d": 8.255
     },
-    "comedian": {
-      "ticker": "BAN",
-      "name": "Comedian",
-      "entry_price": 0.050341,
-      "shares": 92191.26294197075,
-      "entry_value": 4641.00036776175,
-      "current_price": 0.051649,
-      "peak_price": 0.056212,
-      "entry_date": "2026-11-30T03:22:44.114772",
-      "trading_days_held": 6,
-      "last_update_date": "2026-12-06",
-      "momentum_7d": 20.8093
+    "useless-3": {
+      "ticker": "USELESS",
+      "name": "Useless Coin",
+      "entry_price": 0.079255,
+      "shares": 54392.19343515761,
+      "entry_value": 4310.853290703417,
+      "current_price": 0.079255,
+      "peak_price": 0.079255,
+      "entry_date": "2026-12-07T03:24:08.044413",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-07",
+      "momentum_7d": 9.1416
     }
   },
   "closed_trades": [
@@ -1082,6 +1082,71 @@
       "exit_date": "2026-11-30T03:22:44.114772",
       "exit_reason": "Rebalanceo semanal \u2014 sali\u00f3 del top",
       "trading_days_held": 7
+    },
+    {
+      "ticker": "dogwifcoin",
+      "entry_price": 0.138705,
+      "exit_price": 0.1278,
+      "shares": 33459.50302989618,
+      "entry_value": 4641.00036776175,
+      "pnl": -364.87588054101775,
+      "pnl_pct": -0.07862009300313615,
+      "entry_date": "2026-11-30T03:22:44.114772",
+      "exit_date": "2026-12-07T03:24:08.044413",
+      "exit_reason": "Rebalanceo semanal \u2014 sali\u00f3 del top",
+      "trading_days_held": 7
+    },
+    {
+      "ticker": "pudgy-penguins",
+      "entry_price": 0.0043784,
+      "exit_price": 0.00351074,
+      "shares": 1059976.3310254316,
+      "entry_value": 4641.00036776175,
+      "pnl": -919.6990633775262,
+      "pnl_pct": -0.19816828065046593,
+      "entry_date": "2026-11-30T03:22:44.114772",
+      "exit_date": "2026-12-07T03:24:08.044413",
+      "exit_reason": "Rebalanceo semanal \u2014 sali\u00f3 del top",
+      "trading_days_held": 7
+    },
+    {
+      "ticker": "ape-and-pepe",
+      "entry_price": 1.38e-06,
+      "exit_price": 1.39e-06,
+      "shares": 3114765347.491107,
+      "entry_value": 11944.703994791154,
+      "pnl": 31.147653474911433,
+      "pnl_pct": 0.007246376811594287,
+      "entry_date": "2026-11-23T02:41:37.425038",
+      "exit_date": "2026-12-07T03:24:08.044413",
+      "exit_reason": "Rebalanceo semanal \u2014 sali\u00f3 del top",
+      "trading_days_held": 14
+    },
+    {
+      "ticker": "comedian",
+      "entry_price": 0.050341,
+      "exit_price": 0.051649,
+      "shares": 92191.26294197075,
+      "entry_value": 4641.00036776175,
+      "pnl": 120.58617192809808,
+      "pnl_pct": 0.025982797322262247,
+      "entry_date": "2026-11-30T03:22:44.114772",
+      "exit_date": "2026-12-07T03:24:08.044413",
+      "exit_reason": "Rebalanceo semanal \u2014 sali\u00f3 del top",
+      "trading_days_held": 7
+    },
+    {
+      "ticker": "cash-cat",
+      "entry_price": 0.055209,
+      "exit_price": 0.053124,
+      "shares": 84062.3877947753,
+      "entry_value": 4641.00036776175,
+      "pnl": -175.2700785521068,
+      "pnl_pct": -0.037765581698636155,
+      "entry_date": "2026-11-30T03:22:44.114772",
+      "exit_date": "2026-12-07T03:24:08.044413",
+      "exit_reason": "Rebalanceo semanal \u2014 sali\u00f3 del top",
+      "trading_days_held": 7
     }
   ],
   "equity_history": [
@@ -1820,7 +1885,11 @@
     {
       "date": "2026-12-06",
       "equity": 21493.025951392377
+    },
+    {
+      "date": "2026-12-07",
+      "equity": 21554.266453517088
     }
   ],
-  "last_rebalance": "2026-48"
+  "last_rebalance": "2026-49"
 }
