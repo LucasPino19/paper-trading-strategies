@@ -1,19 +1,51 @@
 {
   "initial_capital": 10000.0,
-  "cash": 7480.978823361942,
+  "cash": 3665.679623447352,
   "open_positions": {
     "AAPL": {
       "ticker": "AAPL",
       "entry_price": 345.85418701171875,
       "shares": 7.148316991990429,
       "entry_value": 2472.2753617669046,
-      "current_price": 345.87,
-      "peak_price": 345.87,
+      "current_price": 349.4599914550781,
+      "peak_price": 349.4599914550781,
       "volume_spiked": false,
-      "trading_days_held": 2,
-      "last_update_date": "2026-12-05",
+      "trading_days_held": 3,
+      "last_update_date": "2026-12-08",
       "entry_date": "2026-12-03T19:49:21.022003",
       "sps_score": 23.239190550897632,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0
+    },
+    "TSLA": {
+      "ticker": "TSLA",
+      "entry_price": 368.1199951171875,
+      "shares": 6.096636088170469,
+      "entry_value": 2244.2936470085824,
+      "current_price": 368.1199951171875,
+      "peak_price": 368.1199951171875,
+      "volume_spiked": false,
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-08",
+      "entry_date": "2026-12-08T06:11:52.603766",
+      "sps_score": 34.20451205493297,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0
+    },
+    "META": {
+      "ticker": "META",
+      "entry_price": 650.5999755859375,
+      "shares": 2.4147027541634056,
+      "entry_value": 1571.0055529060078,
+      "current_price": 650.5999755859375,
+      "peak_price": 650.5999755859375,
+      "volume_spiked": false,
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-08",
+      "entry_date": "2026-12-08T06:11:52.711104",
+      "sps_score": 12.776783174520375,
       "short_float_pct": 0,
       "float_shares_m": 0,
       "dtc": 0
@@ -1755,6 +1787,10 @@
     {
       "date": "2026-12-05",
       "equity": 9953.367221381672
+    },
+    {
+      "date": "2026-12-08",
+      "equity": 9979.029618301107
     }
   ]
 }
