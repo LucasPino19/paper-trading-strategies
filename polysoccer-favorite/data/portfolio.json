@@ -12,8 +12,8 @@
       "current_price": 0.61,
       "peak_price": 0.61,
       "entry_date": "2026-12-03T21:52:58.664284",
-      "trading_days_held": 4,
-      "last_update_date": "2026-12-07"
+      "trading_days_held": 5,
+      "last_update_date": "2026-12-08"
     },
     "0xf0349656e014a0b0f6186536055ab0aca94b2cc3d7c015ecd44eee312483643b": {
       "ticker": "[YES] Cavaliers vs. Bulls",
@@ -25,8 +25,8 @@
       "current_price": 0.615,
       "peak_price": 0.615,
       "entry_date": "2026-12-03T21:52:58.664284",
-      "trading_days_held": 4,
-      "last_update_date": "2026-12-07"
+      "trading_days_held": 5,
+      "last_update_date": "2026-12-08"
     },
     "0x01a58da09fb7f52482d1b0debd2d647580000000000000000000000000000000": {
       "ticker": "[YES] Counter-Strike: G2 vs Legacy (BO3) - P",
@@ -38,8 +38,8 @@
       "current_price": 0.615,
       "peak_price": 0.615,
       "entry_date": "2026-12-03T21:52:58.664284",
-      "trading_days_held": 4,
-      "last_update_date": "2026-12-07"
+      "trading_days_held": 5,
+      "last_update_date": "2026-12-08"
     },
     "0x01716b5756c0627950421cb1f0b627d110000000000000000000000000000000": {
       "ticker": "[YES] Counter-Strike: Astralis vs BB Team - ",
@@ -51,8 +51,8 @@
       "current_price": 0.785,
       "peak_price": 0.785,
       "entry_date": "2026-12-04T11:19:59.072323",
-      "trading_days_held": 3,
-      "last_update_date": "2026-12-07"
+      "trading_days_held": 4,
+      "last_update_date": "2026-12-08"
     },
     "0x01a343dca36f0ffeb36000d1a94777ad44000000000000000000000000000000": {
       "ticker": "[YES] Map Handicap: TS (-1.5) vs FUT Esports",
@@ -64,8 +64,8 @@
       "current_price": 0.715,
       "peak_price": 0.715,
       "entry_date": "2026-12-04T11:19:59.072323",
-      "trading_days_held": 3,
-      "last_update_date": "2026-12-07"
+      "trading_days_held": 4,
+      "last_update_date": "2026-12-08"
     }
   },
   "closed_trades": [
@@ -1979,6 +1979,10 @@
     },
     {
       "date": "2026-12-07",
+      "equity": 9901.875997884985
+    },
+    {
+      "date": "2026-12-08",
       "equity": 9901.875997884985
     }
   ]
