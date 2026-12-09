@@ -1,49 +1,17 @@
 {
   "initial_capital": 10000.0,
-  "cash": 3399.844574646468,
+  "cash": 6150.882668741409,
   "open_positions": {
-    "TSLA": {
-      "ticker": "TSLA",
-      "entry_price": 384.67999267578125,
-      "shares": 4.339445234837327,
-      "entry_value": 1669.297761154177,
-      "current_price": 368.1199951171875,
-      "peak_price": 426.6600036621094,
-      "volume_spiked": false,
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-08",
-      "entry_date": "2026-11-24T23:35:34.461259",
-      "sps_score": 68.46812786677359,
-      "short_float_pct": 0,
-      "float_shares_m": 0,
-      "dtc": 0
-    },
-    "AAPL": {
-      "ticker": "AAPL",
-      "entry_price": 354.07000732421875,
-      "shares": 3.3002186252334305,
-      "entry_value": 1168.5084328079238,
-      "current_price": 349.4599914550781,
-      "peak_price": 358.5400085449219,
-      "volume_spiked": false,
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-08",
-      "entry_date": "2026-11-24T23:35:34.553172",
-      "sps_score": 51.72896629325741,
-      "short_float_pct": 0,
-      "float_shares_m": 0,
-      "dtc": 0
-    },
     "META": {
       "ticker": "META",
       "entry_price": 650.5999755859375,
       "shares": 2.2395885351283615,
       "entry_value": 1457.0762462770576,
-      "current_price": 650.5999755859375,
-      "peak_price": 650.5999755859375,
+      "current_price": 660.6199951171875,
+      "peak_price": 660.6199951171875,
       "volume_spiked": false,
-      "trading_days_held": 1,
-      "last_update_date": "2026-12-08",
+      "trading_days_held": 2,
+      "last_update_date": "2026-12-09",
       "entry_date": "2026-12-08T03:42:31.629574",
       "sps_score": 64.1934027330211,
       "short_float_pct": 0,
@@ -1305,6 +1273,50 @@
       "pnl": -254.30994299140593,
       "pnl_pct": -0.10664182522529753,
       "exit_reason": "Stop loss: -10.7%"
+    },
+    {
+      "ticker": "TSLA",
+      "entry_price": 384.67999267578125,
+      "shares": 4.339445234837327,
+      "entry_value": 1669.297761154177,
+      "current_price": 364.70001220703125,
+      "peak_price": 426.6600036621094,
+      "volume_spiked": false,
+      "trading_days_held": 10,
+      "last_update_date": "2026-12-09",
+      "entry_date": "2026-11-24T23:35:34.461259",
+      "sps_score": 68.46812786677359,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0,
+      "exit_price": 364.70001220703125,
+      "exit_date": "2026-12-09T00:53:44.606326",
+      "proceeds": 1582.5957301169167,
+      "pnl": -86.70203103726021,
+      "pnl_pct": -0.051939224418124874,
+      "exit_reason": "Stop de tiempo: 10d \u2014 -5.2%"
+    },
+    {
+      "ticker": "AAPL",
+      "entry_price": 354.07000732421875,
+      "shares": 3.3002186252334305,
+      "entry_value": 1168.5084328079238,
+      "current_price": 354.04998779296875,
+      "peak_price": 358.5400085449219,
+      "volume_spiked": false,
+      "trading_days_held": 10,
+      "last_update_date": "2026-12-09",
+      "entry_date": "2026-11-24T23:35:34.553172",
+      "sps_score": 51.72896629325741,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0,
+      "exit_price": 354.04998779296875,
+      "exit_date": "2026-12-09T00:53:44.608416",
+      "proceeds": 1168.442363978024,
+      "pnl": -0.06606882989967744,
+      "pnl_pct": -5.6541166537338674e-05,
+      "exit_reason": "Stop de tiempo: 10d \u2014 -0.0%"
     }
   ],
   "equity_history": [
@@ -1851,6 +1863,10 @@
     {
       "date": "2026-12-08",
       "equity": 7607.6517521571095
+    },
+    {
+      "date": "2026-12-09",
+      "equity": 7630.399635882417
     }
   ]
 }
