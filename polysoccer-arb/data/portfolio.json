@@ -12,8 +12,8 @@
       "current_price": 0.165,
       "peak_price": 0.165,
       "entry_date": "2026-12-04T11:29:47.359021",
-      "trading_days_held": 4,
-      "last_update_date": "2026-12-08"
+      "trading_days_held": 5,
+      "last_update_date": "2026-12-09"
     },
     "0xe5633102d81bb159b72bdd4edf3122e7cf7193df214e8493cb8cbc7a53bb79ee": {
       "ticker": "[YES] Will Manchester United be relegated fr",
@@ -25,8 +25,8 @@
       "current_price": 0.15,
       "peak_price": 0.15,
       "entry_date": "2026-12-06T03:52:33.839738",
-      "trading_days_held": 2,
-      "last_update_date": "2026-12-08"
+      "trading_days_held": 3,
+      "last_update_date": "2026-12-09"
     }
   },
   "closed_trades": [
@@ -1037,6 +1037,10 @@
     },
     {
       "date": "2026-12-08",
+      "equity": 11499.529744436872
+    },
+    {
+      "date": "2026-12-09",
       "equity": 11499.529744436872
     }
   ]
