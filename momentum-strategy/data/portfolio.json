@@ -1,19 +1,51 @@
 {
   "initial_capital": 10000.0,
-  "cash": 6150.882668741409,
+  "cash": 3013.932507683291,
   "open_positions": {
     "META": {
       "ticker": "META",
       "entry_price": 650.5999755859375,
       "shares": 2.2395885351283615,
       "entry_value": 1457.0762462770576,
-      "current_price": 660.6199951171875,
+      "current_price": 651.1699829101562,
       "peak_price": 660.6199951171875,
       "volume_spiked": false,
-      "trading_days_held": 2,
-      "last_update_date": "2026-12-09",
+      "trading_days_held": 3,
+      "last_update_date": "2026-12-10",
       "entry_date": "2026-12-08T03:42:31.629574",
       "sps_score": 64.1934027330211,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0
+    },
+    "AAPL": {
+      "ticker": "AAPL",
+      "entry_price": 352.2699890136719,
+      "shares": 5.238211764189786,
+      "entry_value": 1845.2648006224226,
+      "current_price": 352.2699890136719,
+      "peak_price": 352.2699890136719,
+      "volume_spiked": false,
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-10",
+      "entry_date": "2026-12-10T05:11:13.899939",
+      "sps_score": 43.75582997205285,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0
+    },
+    "PLTR": {
+      "ticker": "PLTR",
+      "entry_price": 188.41000366210938,
+      "shares": 6.855715383097056,
+      "entry_value": 1291.6853604356959,
+      "current_price": 188.41000366210938,
+      "peak_price": 188.41000366210938,
+      "volume_spiked": false,
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-10",
+      "entry_date": "2026-12-10T05:11:14.017065",
+      "sps_score": 40.69546145681113,
       "short_float_pct": 0,
       "float_shares_m": 0,
       "dtc": 0
@@ -1867,6 +1899,10 @@
     {
       "date": "2026-12-09",
       "equity": 7630.399635882417
+    },
+    {
+      "date": "2026-12-10",
+      "equity": 7609.235496886727
     }
   ]
 }
