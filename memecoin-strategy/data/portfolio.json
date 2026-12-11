@@ -8,11 +8,11 @@
       "entry_price": 3.60336e-07,
       "shares": 11963426609.340773,
       "entry_value": 4310.853290703417,
-      "current_price": 2.58121e-07,
+      "current_price": 2.90619e-07,
       "peak_price": 3.60336e-07,
       "entry_date": "2026-12-07T03:24:08.044413",
-      "trading_days_held": 3,
-      "last_update_date": "2026-12-10",
+      "trading_days_held": 4,
+      "last_update_date": "2026-12-11",
       "momentum_7d": 32.5493
     },
     "pepe": {
@@ -21,11 +21,11 @@
       "entry_price": 3.54e-06,
       "shares": 1217755166.865372,
       "entry_value": 4310.853290703417,
-      "current_price": 3.6e-06,
+      "current_price": 3.59e-06,
       "peak_price": 3.66e-06,
       "entry_date": "2026-12-07T03:24:08.044413",
-      "trading_days_held": 3,
-      "last_update_date": "2026-12-10",
+      "trading_days_held": 4,
+      "last_update_date": "2026-12-11",
       "momentum_7d": 0.7433
     },
     "official-trump": {
@@ -34,11 +34,11 @@
       "entry_price": 0.737932,
       "shares": 5841.8028906503805,
       "entry_value": 4310.853290703417,
-      "current_price": 0.755582,
+      "current_price": 0.744589,
       "peak_price": 0.756141,
       "entry_date": "2026-12-07T03:24:08.044413",
-      "trading_days_held": 3,
-      "last_update_date": "2026-12-10",
+      "trading_days_held": 4,
+      "last_update_date": "2026-12-11",
       "momentum_7d": 6.0082
     },
     "bianrensheng": {
@@ -47,11 +47,11 @@
       "entry_price": 0.473424,
       "shares": 9105.692340699705,
       "entry_value": 4310.853290703417,
-      "current_price": 0.489053,
-      "peak_price": 0.496327,
+      "current_price": 0.506456,
+      "peak_price": 0.506456,
       "entry_date": "2026-12-07T03:24:08.044413",
-      "trading_days_held": 3,
-      "last_update_date": "2026-12-10",
+      "trading_days_held": 4,
+      "last_update_date": "2026-12-11",
       "momentum_7d": 8.255
     },
     "useless-3": {
@@ -60,11 +60,11 @@
       "entry_price": 0.079255,
       "shares": 54392.19343515761,
       "entry_value": 4310.853290703417,
-      "current_price": 0.080253,
+      "current_price": 0.075847,
       "peak_price": 0.08288,
       "entry_date": "2026-12-07T03:24:08.044413",
-      "trading_days_held": 3,
-      "last_update_date": "2026-12-10",
+      "trading_days_held": 4,
+      "last_update_date": "2026-12-11",
       "momentum_7d": 9.1416
     }
   },
@@ -1901,6 +1901,10 @@
     {
       "date": "2026-12-10",
       "equity": 20704.1942083163
+    },
+    {
+      "date": "2026-12-11",
+      "equity": 20935.39951495098
     }
   ],
   "last_rebalance": "2026-49"
