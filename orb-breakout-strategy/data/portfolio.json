@@ -1,49 +1,17 @@
 {
   "initial_capital": 10000.0,
-  "cash": 4264.731765050568,
+  "cash": 7495.545655693224,
   "open_positions": {
-    "AVGO": {
-      "ticker": "AVGO",
-      "entry_price": 313.55,
-      "shares": 5.18708594450026,
-      "entry_value": 1626.4107978980564,
-      "current_price": 316.3699951171875,
-      "peak_price": 344.2301025390625,
-      "volume_spiked": false,
-      "trading_days_held": 11,
-      "last_update_date": "2026-12-10",
-      "entry_date": "2026-11-24T01:48:50.526350",
-      "sps_score": 7.087469929948086,
-      "short_float_pct": 0,
-      "float_shares_m": 0,
-      "dtc": 0
-    },
-    "AMD": {
-      "ticker": "AMD",
-      "entry_price": 413.2699890136719,
-      "shares": 3.821692659572962,
-      "entry_value": 1579.3908834353485,
-      "current_price": 437.8500061035156,
-      "peak_price": 492.05499267578125,
-      "volume_spiked": false,
-      "trading_days_held": 11,
-      "last_update_date": "2026-12-10",
-      "entry_date": "2026-11-24T23:35:38.209422",
-      "sps_score": 8.463100816575777,
-      "short_float_pct": 0,
-      "float_shares_m": 0,
-      "dtc": 0
-    },
     "XLF": {
       "ticker": "XLF",
       "entry_price": 56.45000076293945,
       "shares": 32.37807192770883,
       "entry_value": 1827.7421850216722,
-      "current_price": 56.20000076293945,
+      "current_price": 54.66999816894531,
       "peak_price": 56.45000076293945,
       "volume_spiked": false,
-      "trading_days_held": 4,
-      "last_update_date": "2026-12-10",
+      "trading_days_held": 5,
+      "last_update_date": "2026-12-11",
       "entry_date": "2026-12-04T22:06:49.595026",
       "sps_score": 2.476988473364511,
       "short_float_pct": 0,
@@ -953,6 +921,50 @@
       "pnl": 25.301614108193462,
       "pnl_pct": 0.01062233004282668,
       "exit_reason": "Stop de tiempo: 12d \u2014 +1.1%"
+    },
+    {
+      "ticker": "AVGO",
+      "entry_price": 313.55,
+      "shares": 5.18708594450026,
+      "entry_value": 1626.4107978980564,
+      "current_price": 322.6600036621094,
+      "peak_price": 344.2301025390625,
+      "volume_spiked": false,
+      "trading_days_held": 12,
+      "last_update_date": "2026-12-11",
+      "entry_date": "2026-11-24T01:48:50.526350",
+      "sps_score": 7.087469929948086,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0,
+      "exit_price": 322.6600036621094,
+      "exit_date": "2026-12-11T07:14:02.381707",
+      "proceeds": 1673.6651698481298,
+      "pnl": 47.25437195007339,
+      "pnl_pct": 0.02905438897180471,
+      "exit_reason": "Stop de tiempo: 12d \u2014 +2.9%"
+    },
+    {
+      "ticker": "AMD",
+      "entry_price": 413.2699890136719,
+      "shares": 3.821692659572962,
+      "entry_value": 1579.3908834353485,
+      "current_price": 407.45001220703125,
+      "peak_price": 492.05499267578125,
+      "volume_spiked": false,
+      "trading_days_held": 12,
+      "last_update_date": "2026-12-11",
+      "entry_date": "2026-11-24T23:35:38.209422",
+      "sps_score": 8.463100816575777,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0,
+      "exit_price": 407.45001220703125,
+      "exit_date": "2026-12-11T07:14:02.383268",
+      "proceeds": 1557.1487207945252,
+      "pnl": -22.24216264082338,
+      "pnl_pct": -0.014082747262947495,
+      "exit_reason": "Stop de tiempo: 12d \u2014 -1.4%"
     }
   ],
   "equity_history": [
@@ -1507,6 +1519,10 @@
     {
       "date": "2026-12-10",
       "equity": 9398.745941344074
+    },
+    {
+      "date": "2026-12-11",
+      "equity": 9265.654788695045
     }
   ]
 }
