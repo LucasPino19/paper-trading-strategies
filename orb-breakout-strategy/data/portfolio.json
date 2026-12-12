@@ -1,19 +1,51 @@
 {
   "initial_capital": 10000.0,
-  "cash": 7495.545655693224,
+  "cash": 3672.8173712896805,
   "open_positions": {
     "XLF": {
       "ticker": "XLF",
       "entry_price": 56.45000076293945,
       "shares": 32.37807192770883,
       "entry_value": 1827.7421850216722,
-      "current_price": 54.66999816894531,
+      "current_price": 54.310001373291016,
       "peak_price": 56.45000076293945,
       "volume_spiked": false,
-      "trading_days_held": 5,
-      "last_update_date": "2026-12-11",
+      "trading_days_held": 6,
+      "last_update_date": "2026-12-12",
       "entry_date": "2026-12-04T22:06:49.595026",
       "sps_score": 2.476988473364511,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0
+    },
+    "META": {
+      "ticker": "META",
+      "entry_price": 687.3400268554688,
+      "shares": 3.2715448087541796,
+      "entry_value": 2248.663696707967,
+      "current_price": 687.3400268554688,
+      "peak_price": 687.3400268554688,
+      "volume_spiked": false,
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-12",
+      "entry_date": "2026-12-12T07:10:34.898101",
+      "sps_score": 9.535932258761168,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0
+    },
+    "AVGO": {
+      "ticker": "AVGO",
+      "entry_price": 350.79998779296875,
+      "shares": 4.487071386742867,
+      "entry_value": 1574.064587695577,
+      "current_price": 350.79998779296875,
+      "peak_price": 350.79998779296875,
+      "volume_spiked": false,
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-12",
+      "entry_date": "2026-12-12T07:10:34.955959",
+      "sps_score": 7.087469929948086,
       "short_float_pct": 0,
       "float_shares_m": 0,
       "dtc": 0
@@ -1523,6 +1555,10 @@
     {
       "date": "2026-12-11",
       "equity": 9265.654788695045
+    },
+    {
+      "date": "2026-12-12",
+      "equity": 9253.998786551607
     }
   ]
 }
