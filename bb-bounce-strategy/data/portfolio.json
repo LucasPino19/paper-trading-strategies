@@ -1,7 +1,24 @@
 {
   "initial_capital": 10000.0,
-  "cash": 9340.431127730992,
-  "open_positions": {},
+  "cash": 6538.301789411695,
+  "open_positions": {
+    "JNJ": {
+      "ticker": "JNJ",
+      "entry_price": 258.4800109863281,
+      "shares": 10.840797041236243,
+      "entry_value": 2802.1293383192974,
+      "current_price": 258.4800109863281,
+      "peak_price": 258.4800109863281,
+      "volume_spiked": false,
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-12",
+      "entry_date": "2026-12-12T11:22:47.032082",
+      "sps_score": 36.99842833523355,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0
+    }
+  },
   "closed_trades": [
     {
       "ticker": "AMZN",
@@ -925,6 +942,10 @@
     },
     {
       "date": "2026-12-11",
+      "equity": 9340.431127730992
+    },
+    {
+      "date": "2026-12-12",
       "equity": 9340.431127730992
     }
   ]
