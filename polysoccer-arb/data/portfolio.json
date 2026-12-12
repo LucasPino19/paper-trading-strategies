@@ -12,8 +12,8 @@
       "current_price": 0.2,
       "peak_price": 0.2,
       "entry_date": "2026-12-04T11:29:47.359021",
-      "trading_days_held": 7,
-      "last_update_date": "2026-12-11"
+      "trading_days_held": 8,
+      "last_update_date": "2026-12-12"
     },
     "0xe5633102d81bb159b72bdd4edf3122e7cf7193df214e8493cb8cbc7a53bb79ee": {
       "ticker": "[YES] Will Manchester United be relegated fr",
@@ -25,8 +25,8 @@
       "current_price": 0.15,
       "peak_price": 0.15,
       "entry_date": "2026-12-06T03:52:33.839738",
-      "trading_days_held": 5,
-      "last_update_date": "2026-12-11"
+      "trading_days_held": 6,
+      "last_update_date": "2026-12-12"
     },
     "0xd961e85c58d27699749eaa069e629519e2f4af701a7c2a02a486dca77e101fdc": {
       "ticker": "[YES] Will Manchester City win the 2026-27 U",
@@ -38,8 +38,8 @@
       "current_price": 0.0545,
       "peak_price": 0.0545,
       "entry_date": "2026-12-11T11:59:01.153411",
-      "trading_days_held": 0,
-      "last_update_date": "2026-12-11"
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-12"
     }
   },
   "closed_trades": [
@@ -1062,6 +1062,10 @@
     },
     {
       "date": "2026-12-11",
+      "equity": 11987.388582079648
+    },
+    {
+      "date": "2026-12-12",
       "equity": 11987.388582079648
     }
   ]
