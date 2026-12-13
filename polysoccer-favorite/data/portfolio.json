@@ -2,45 +2,6 @@
   "initial_capital": 10000.0,
   "cash": 0.0,
   "open_positions": {
-    "0x0104592f4e1d72718ace7c93561a966bdc000000000000000000000000000000": {
-      "ticker": "[YES] Dota 2: Team Resilience vs CyberHero (",
-      "direction": "YES",
-      "condition_id": "0x0104592f4e1d72718ace7c93561a966bdc000000000000000000000000000000",
-      "entry_price": 0.61,
-      "shares": 3246.516720618028,
-      "entry_value": 1980.3751995769971,
-      "current_price": 0.61,
-      "peak_price": 0.61,
-      "entry_date": "2026-12-03T21:52:58.664284",
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-12"
-    },
-    "0xf0349656e014a0b0f6186536055ab0aca94b2cc3d7c015ecd44eee312483643b": {
-      "ticker": "[YES] Cavaliers vs. Bulls",
-      "direction": "YES",
-      "condition_id": "0xf0349656e014a0b0f6186536055ab0aca94b2cc3d7c015ecd44eee312483643b",
-      "entry_price": 0.615,
-      "shares": 3220.1222757349547,
-      "entry_value": 1980.3751995769971,
-      "current_price": 0.615,
-      "peak_price": 0.615,
-      "entry_date": "2026-12-03T21:52:58.664284",
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-12"
-    },
-    "0x01a58da09fb7f52482d1b0debd2d647580000000000000000000000000000000": {
-      "ticker": "[YES] Counter-Strike: G2 vs Legacy (BO3) - P",
-      "direction": "YES",
-      "condition_id": "0x01a58da09fb7f52482d1b0debd2d647580000000000000000000000000000000",
-      "entry_price": 0.615,
-      "shares": 3220.1222757349547,
-      "entry_value": 1980.3751995769971,
-      "current_price": 0.615,
-      "peak_price": 0.615,
-      "entry_date": "2026-12-03T21:52:58.664284",
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-12"
-    },
     "0x01716b5756c0627950421cb1f0b627d110000000000000000000000000000000": {
       "ticker": "[YES] Counter-Strike: Astralis vs BB Team - ",
       "direction": "YES",
@@ -51,8 +12,8 @@
       "current_price": 0.785,
       "peak_price": 0.785,
       "entry_date": "2026-12-04T11:19:59.072323",
-      "trading_days_held": 8,
-      "last_update_date": "2026-12-12"
+      "trading_days_held": 9,
+      "last_update_date": "2026-12-13"
     },
     "0x01a343dca36f0ffeb36000d1a94777ad44000000000000000000000000000000": {
       "ticker": "[YES] Map Handicap: TS (-1.5) vs FUT Esports",
@@ -64,8 +25,47 @@
       "current_price": 0.715,
       "peak_price": 0.715,
       "entry_date": "2026-12-04T11:19:59.072323",
-      "trading_days_held": 8,
-      "last_update_date": "2026-12-12"
+      "trading_days_held": 9,
+      "last_update_date": "2026-12-13"
+    },
+    "0x0114402d1f2c8cf2e5416d08b90412687d000000000000000000000000000000": {
+      "ticker": "[YES] Counter-Strike: Natus Vincere vs FURIA",
+      "direction": "YES",
+      "condition_id": "0x0114402d1f2c8cf2e5416d08b90412687d000000000000000000000000000000",
+      "entry_price": 0.605,
+      "shares": 3273.347437317351,
+      "entry_value": 1980.3751995769971,
+      "current_price": 0.605,
+      "peak_price": 0.605,
+      "entry_date": "2026-12-13T09:49:35.517132",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-13"
+    },
+    "0x39801c351648b08ba814d709d6651212b174520f8f3a2bb6d379ddf1e281ae15": {
+      "ticker": "[YES] Clippers vs. Spurs",
+      "direction": "YES",
+      "condition_id": "0x39801c351648b08ba814d709d6651212b174520f8f3a2bb6d379ddf1e281ae15",
+      "entry_price": 0.695,
+      "shares": 2849.4607188158234,
+      "entry_value": 1980.3751995769971,
+      "current_price": 0.695,
+      "peak_price": 0.695,
+      "entry_date": "2026-12-13T09:49:35.517132",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-13"
+    },
+    "0x7fdac51f6fe44fd5970de14a00b3af0a333ebb875cfc6d7d76cc9e36cd074769": {
+      "ticker": "[YES] Rams vs. 49ers",
+      "direction": "YES",
+      "condition_id": "0x7fdac51f6fe44fd5970de14a00b3af0a333ebb875cfc6d7d76cc9e36cd074769",
+      "entry_price": 0.695,
+      "shares": 2849.4607188158234,
+      "entry_value": 1980.3751995769971,
+      "current_price": 0.695,
+      "peak_price": 0.695,
+      "entry_date": "2026-12-13T09:49:35.517132",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-13"
     }
   },
   "closed_trades": [
@@ -1238,6 +1238,45 @@
       "exit_date": "2026-12-04T11:19:59.072305",
       "exit_reason": "Max hold (10d)",
       "trading_days_held": 10
+    },
+    {
+      "ticker": "[YES] Dota 2: Team Resilience vs CyberHero (",
+      "entry_price": 0.61,
+      "exit_price": 0.61,
+      "shares": 3246.516720618028,
+      "entry_value": 1980.3751995769971,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "entry_date": "2026-12-03T21:52:58.664284",
+      "exit_date": "2026-12-13T09:49:35.517107",
+      "exit_reason": "Max hold (10d)",
+      "trading_days_held": 10
+    },
+    {
+      "ticker": "[YES] Cavaliers vs. Bulls",
+      "entry_price": 0.615,
+      "exit_price": 0.615,
+      "shares": 3220.1222757349547,
+      "entry_value": 1980.3751995769971,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "entry_date": "2026-12-03T21:52:58.664284",
+      "exit_date": "2026-12-13T09:49:35.517116",
+      "exit_reason": "Max hold (10d)",
+      "trading_days_held": 10
+    },
+    {
+      "ticker": "[YES] Counter-Strike: G2 vs Legacy (BO3) - P",
+      "entry_price": 0.615,
+      "exit_price": 0.615,
+      "shares": 3220.1222757349547,
+      "entry_value": 1980.3751995769971,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "entry_date": "2026-12-03T21:52:58.664284",
+      "exit_date": "2026-12-13T09:49:35.517122",
+      "exit_reason": "Max hold (10d)",
+      "trading_days_held": 10
     }
   ],
   "equity_history": [
@@ -1999,6 +2038,10 @@
     },
     {
       "date": "2026-12-12",
+      "equity": 9901.875997884985
+    },
+    {
+      "date": "2026-12-13",
       "equity": 9901.875997884985
     }
   ]
