@@ -2,70 +2,57 @@
   "initial_capital": 10000.0,
   "cash": 0.0,
   "open_positions": {
-    "cheems-token": {
-      "ticker": "CHEEMS",
-      "name": "Cheems Token",
-      "entry_price": 3.60336e-07,
-      "shares": 11963426609.340773,
-      "entry_value": 4310.853290703417,
-      "current_price": 2.87419e-07,
-      "peak_price": 3.60336e-07,
-      "entry_date": "2026-12-07T03:24:08.044413",
-      "trading_days_held": 6,
-      "last_update_date": "2026-12-13",
-      "momentum_7d": 32.5493
-    },
-    "pepe": {
-      "ticker": "PEPE",
-      "name": "Pepe",
-      "entry_price": 3.54e-06,
-      "shares": 1217755166.865372,
-      "entry_value": 4310.853290703417,
-      "current_price": 3.62e-06,
-      "peak_price": 3.66e-06,
-      "entry_date": "2026-12-07T03:24:08.044413",
-      "trading_days_held": 6,
-      "last_update_date": "2026-12-13",
-      "momentum_7d": 0.7433
-    },
     "official-trump": {
       "ticker": "TRUMP",
       "name": "Official Trump",
       "entry_price": 0.737932,
-      "shares": 5841.8028906503805,
-      "entry_value": 4310.853290703417,
-      "current_price": 0.751775,
-      "peak_price": 0.756141,
+      "shares": 6566.32723118428,
+      "entry_value": 4895.263318070147,
+      "current_price": 0.806612,
+      "peak_price": 0.806612,
       "entry_date": "2026-12-07T03:24:08.044413",
-      "trading_days_held": 6,
-      "last_update_date": "2026-12-13",
+      "trading_days_held": 7,
+      "last_update_date": "2026-12-14",
       "momentum_7d": 6.0082
     },
-    "bianrensheng": {
-      "ticker": "\u5e01\u5b89\u4eba\u751f",
-      "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
-      "entry_price": 0.473424,
-      "shares": 9105.692340699705,
-      "entry_value": 4310.853290703417,
-      "current_price": 0.478075,
-      "peak_price": 0.506456,
-      "entry_date": "2026-12-07T03:24:08.044413",
-      "trading_days_held": 6,
-      "last_update_date": "2026-12-13",
-      "momentum_7d": 8.255
+    "memecore": {
+      "ticker": "M",
+      "name": "MemeCore",
+      "entry_price": 0.551633,
+      "shares": 9601.453032360308,
+      "entry_value": 5296.478340600014,
+      "current_price": 0.551633,
+      "peak_price": 0.551633,
+      "entry_date": "2026-12-14T09:58:18.771710",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-14",
+      "momentum_7d": 11.8816
     },
-    "useless-3": {
-      "ticker": "USELESS",
-      "name": "Useless Coin",
-      "entry_price": 0.079255,
-      "shares": 54392.19343515761,
-      "entry_value": 4310.853290703417,
-      "current_price": 0.077533,
-      "peak_price": 0.08288,
-      "entry_date": "2026-12-07T03:24:08.044413",
-      "trading_days_held": 6,
-      "last_update_date": "2026-12-13",
-      "momentum_7d": 9.1416
+    "ape-and-pepe": {
+      "ticker": "APEPE",
+      "name": "Ape and Pepe",
+      "entry_price": 1.43e-06,
+      "shares": 3703831007.412597,
+      "entry_value": 5296.478340600014,
+      "current_price": 1.43e-06,
+      "peak_price": 1.43e-06,
+      "entry_date": "2026-12-14T09:58:18.771710",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-14",
+      "momentum_7d": 0.4892
+    },
+    "banana-for-scale-2": {
+      "ticker": "BANANAS31",
+      "name": "Banana For Scale",
+      "entry_price": 0.00540084,
+      "shares": 980676.7726131515,
+      "entry_value": 5296.478340600012,
+      "current_price": 0.00540084,
+      "peak_price": 0.00540084,
+      "entry_date": "2026-12-14T09:58:18.771710",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-14",
+      "momentum_7d": 28.1675
     }
   },
   "closed_trades": [
@@ -1147,6 +1134,58 @@
       "exit_date": "2026-12-07T03:24:08.044413",
       "exit_reason": "Rebalanceo semanal \u2014 sali\u00f3 del top",
       "trading_days_held": 7
+    },
+    {
+      "ticker": "cheems-token",
+      "entry_price": 3.60336e-07,
+      "exit_price": 2.87419e-07,
+      "shares": 11963426609.340773,
+      "entry_value": 4310.853290703417,
+      "pnl": -872.3371780733013,
+      "pnl_pct": -0.20235835442475916,
+      "entry_date": "2026-12-07T03:24:08.044413",
+      "exit_date": "2026-12-14T09:58:18.771710",
+      "exit_reason": "Rebalanceo semanal \u2014 sali\u00f3 del top",
+      "trading_days_held": 7
+    },
+    {
+      "ticker": "pepe",
+      "entry_price": 3.54e-06,
+      "exit_price": 3.65e-06,
+      "shares": 1217755166.865372,
+      "entry_value": 4310.853290703417,
+      "pnl": 133.9530683551912,
+      "pnl_pct": 0.031073446327683676,
+      "entry_date": "2026-12-07T03:24:08.044413",
+      "exit_date": "2026-12-14T09:58:18.771710",
+      "exit_reason": "Rebalanceo semanal \u2014 sali\u00f3 del top",
+      "trading_days_held": 7
+    },
+    {
+      "ticker": "bianrensheng",
+      "entry_price": 0.473424,
+      "exit_price": 0.470298,
+      "shares": 9105.692340699705,
+      "entry_value": 4310.853290703417,
+      "pnl": -28.464394257027436,
+      "pnl_pct": -0.006602960559667481,
+      "entry_date": "2026-12-07T03:24:08.044413",
+      "exit_date": "2026-12-14T09:58:18.771710",
+      "exit_reason": "Rebalanceo semanal \u2014 sali\u00f3 del top",
+      "trading_days_held": 7
+    },
+    {
+      "ticker": "useless-3",
+      "entry_price": 0.079255,
+      "exit_price": 0.079205,
+      "shares": 54392.19343515761,
+      "entry_value": 4310.853290703417,
+      "pnl": -2.719609671758336,
+      "pnl_pct": -0.000630875023657919,
+      "entry_date": "2026-12-07T03:24:08.044413",
+      "exit_date": "2026-12-14T09:58:18.771710",
+      "exit_reason": "Rebalanceo semanal \u2014 sali\u00f3 del top",
+      "trading_days_held": 7
     }
   ],
   "equity_history": [
@@ -1913,7 +1952,11 @@
     {
       "date": "2026-12-13",
       "equity": 20808.90498418954
+    },
+    {
+      "date": "2026-12-14",
+      "equity": 21185.913362400053
     }
   ],
-  "last_rebalance": "2026-49"
+  "last_rebalance": "2026-50"
 }
