@@ -1,33 +1,7 @@
 {
   "initial_capital": 10000.0,
-  "cash": 0.0,
+  "cash": 3960.7503991539925,
   "open_positions": {
-    "0x01716b5756c0627950421cb1f0b627d110000000000000000000000000000000": {
-      "ticker": "[YES] Counter-Strike: Astralis vs BB Team - ",
-      "direction": "YES",
-      "condition_id": "0x01716b5756c0627950421cb1f0b627d110000000000000000000000000000000",
-      "entry_price": 0.785,
-      "shares": 2522.7709548751554,
-      "entry_value": 1980.3751995769971,
-      "current_price": 0.785,
-      "peak_price": 0.785,
-      "entry_date": "2026-12-04T11:19:59.072323",
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-13"
-    },
-    "0x01a343dca36f0ffeb36000d1a94777ad44000000000000000000000000000000": {
-      "ticker": "[YES] Map Handicap: TS (-1.5) vs FUT Esports",
-      "direction": "YES",
-      "condition_id": "0x01a343dca36f0ffeb36000d1a94777ad44000000000000000000000000000000",
-      "entry_price": 0.715,
-      "shares": 2769.7555238839095,
-      "entry_value": 1980.3751995769953,
-      "current_price": 0.715,
-      "peak_price": 0.715,
-      "entry_date": "2026-12-04T11:19:59.072323",
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-13"
-    },
     "0x0114402d1f2c8cf2e5416d08b90412687d000000000000000000000000000000": {
       "ticker": "[YES] Counter-Strike: Natus Vincere vs FURIA",
       "direction": "YES",
@@ -38,8 +12,8 @@
       "current_price": 0.605,
       "peak_price": 0.605,
       "entry_date": "2026-12-13T09:49:35.517132",
-      "trading_days_held": 0,
-      "last_update_date": "2026-12-13"
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-14"
     },
     "0x39801c351648b08ba814d709d6651212b174520f8f3a2bb6d379ddf1e281ae15": {
       "ticker": "[YES] Clippers vs. Spurs",
@@ -51,8 +25,8 @@
       "current_price": 0.695,
       "peak_price": 0.695,
       "entry_date": "2026-12-13T09:49:35.517132",
-      "trading_days_held": 0,
-      "last_update_date": "2026-12-13"
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-14"
     },
     "0x7fdac51f6fe44fd5970de14a00b3af0a333ebb875cfc6d7d76cc9e36cd074769": {
       "ticker": "[YES] Rams vs. 49ers",
@@ -64,8 +38,8 @@
       "current_price": 0.695,
       "peak_price": 0.695,
       "entry_date": "2026-12-13T09:49:35.517132",
-      "trading_days_held": 0,
-      "last_update_date": "2026-12-13"
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-14"
     }
   },
   "closed_trades": [
@@ -1277,6 +1251,32 @@
       "exit_date": "2026-12-13T09:49:35.517122",
       "exit_reason": "Max hold (10d)",
       "trading_days_held": 10
+    },
+    {
+      "ticker": "[YES] Counter-Strike: Astralis vs BB Team - ",
+      "entry_price": 0.785,
+      "exit_price": 0.785,
+      "shares": 2522.7709548751554,
+      "entry_value": 1980.3751995769971,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "entry_date": "2026-12-04T11:19:59.072323",
+      "exit_date": "2026-12-14T10:18:16.258785",
+      "exit_reason": "Max hold (10d)",
+      "trading_days_held": 10
+    },
+    {
+      "ticker": "[YES] Map Handicap: TS (-1.5) vs FUT Esports",
+      "entry_price": 0.715,
+      "exit_price": 0.715,
+      "shares": 2769.7555238839095,
+      "entry_value": 1980.3751995769953,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "entry_date": "2026-12-04T11:19:59.072323",
+      "exit_date": "2026-12-14T10:18:16.258799",
+      "exit_reason": "Max hold (10d)",
+      "trading_days_held": 10
     }
   ],
   "equity_history": [
@@ -2042,6 +2042,10 @@
     },
     {
       "date": "2026-12-13",
+      "equity": 9901.875997884985
+    },
+    {
+      "date": "2026-12-14",
       "equity": 9901.875997884985
     }
   ]
