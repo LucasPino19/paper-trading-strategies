@@ -1,6 +1,6 @@
 {
   "initial_capital": 10000.0,
-  "cash": 3960.7503991539925,
+  "cash": 0.0,
   "open_positions": {
     "0x0114402d1f2c8cf2e5416d08b90412687d000000000000000000000000000000": {
       "ticker": "[YES] Counter-Strike: Natus Vincere vs FURIA",
@@ -12,8 +12,8 @@
       "current_price": 0.605,
       "peak_price": 0.605,
       "entry_date": "2026-12-13T09:49:35.517132",
-      "trading_days_held": 1,
-      "last_update_date": "2026-12-14"
+      "trading_days_held": 2,
+      "last_update_date": "2026-12-15"
     },
     "0x39801c351648b08ba814d709d6651212b174520f8f3a2bb6d379ddf1e281ae15": {
       "ticker": "[YES] Clippers vs. Spurs",
@@ -25,8 +25,8 @@
       "current_price": 0.695,
       "peak_price": 0.695,
       "entry_date": "2026-12-13T09:49:35.517132",
-      "trading_days_held": 1,
-      "last_update_date": "2026-12-14"
+      "trading_days_held": 2,
+      "last_update_date": "2026-12-15"
     },
     "0x7fdac51f6fe44fd5970de14a00b3af0a333ebb875cfc6d7d76cc9e36cd074769": {
       "ticker": "[YES] Rams vs. 49ers",
@@ -38,8 +38,34 @@
       "current_price": 0.695,
       "peak_price": 0.695,
       "entry_date": "2026-12-13T09:49:35.517132",
-      "trading_days_held": 1,
-      "last_update_date": "2026-12-14"
+      "trading_days_held": 2,
+      "last_update_date": "2026-12-15"
+    },
+    "0xcfaa352a2fa15a51ba8f6cbe3b08d1ba5f520cec395b18c3836ca650cb60b303": {
+      "ticker": "[YES] Spurs vs. Cavaliers",
+      "direction": "YES",
+      "condition_id": "0xcfaa352a2fa15a51ba8f6cbe3b08d1ba5f520cec395b18c3836ca650cb60b303",
+      "entry_price": 0.645,
+      "shares": 3070.3491466310034,
+      "entry_value": 1980.3751995769971,
+      "current_price": 0.645,
+      "peak_price": 0.645,
+      "entry_date": "2026-12-15T16:16:58.944982",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-15"
+    },
+    "0x02b0901379ff9aad7f590cde5fb1587b70000300000000000000000000000100": {
+      "ticker": "[YES] Will Northampton Town FC vs. Exeter Ci",
+      "direction": "YES",
+      "condition_id": "0x02b0901379ff9aad7f590cde5fb1587b70000300000000000000000000000100",
+      "entry_price": 0.705,
+      "shares": 2809.042836279426,
+      "entry_value": 1980.3751995769953,
+      "current_price": 0.705,
+      "peak_price": 0.705,
+      "entry_date": "2026-12-15T16:16:58.944982",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-15"
     }
   },
   "closed_trades": [
@@ -2046,6 +2072,10 @@
     },
     {
       "date": "2026-12-14",
+      "equity": 9901.875997884985
+    },
+    {
+      "date": "2026-12-15",
       "equity": 9901.875997884985
     }
   ]
