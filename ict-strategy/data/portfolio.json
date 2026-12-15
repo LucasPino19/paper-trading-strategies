@@ -1,17 +1,17 @@
 {
   "initial_capital": 10000.0,
-  "cash": 6086.457129155046,
+  "cash": 4260.519990408532,
   "open_positions": {
     "TSLA": {
       "ticker": "TSLA",
       "entry_price": 368.1199951171875,
       "shares": 6.096636088170469,
       "entry_value": 2244.2936470085824,
-      "current_price": 349.1700134277344,
+      "current_price": 362.57000732421875,
       "peak_price": 368.1199951171875,
       "volume_spiked": false,
-      "trading_days_held": 5,
-      "last_update_date": "2026-12-12",
+      "trading_days_held": 6,
+      "last_update_date": "2026-12-15",
       "entry_date": "2026-12-08T06:11:52.603766",
       "sps_score": 34.20451205493297,
       "short_float_pct": 0,
@@ -23,13 +23,29 @@
       "entry_price": 650.5999755859375,
       "shares": 2.4147027541634056,
       "entry_value": 1571.0055529060078,
-      "current_price": 687.3400268554688,
+      "current_price": 659.1400146484375,
       "peak_price": 687.3400268554688,
       "volume_spiked": false,
-      "trading_days_held": 5,
-      "last_update_date": "2026-12-12",
+      "trading_days_held": 6,
+      "last_update_date": "2026-12-15",
       "entry_date": "2026-12-08T06:11:52.711104",
       "sps_score": 12.776783174520375,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0
+    },
+    "AMZN": {
+      "ticker": "AMZN",
+      "entry_price": 253.27999877929688,
+      "shares": 7.209164353864352,
+      "entry_value": 1825.9371387465137,
+      "current_price": 253.27999877929688,
+      "peak_price": 253.27999877929688,
+      "volume_spiked": false,
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-15",
+      "entry_date": "2026-12-15T14:17:19.834623",
+      "sps_score": 25.90222577935294,
       "short_float_pct": 0,
       "float_shares_m": 0,
       "dtc": 0
@@ -1813,6 +1829,10 @@
     {
       "date": "2026-12-12",
       "equity": 9874.941489820187
+    },
+    {
+      "date": "2026-12-15",
+      "equity": 9888.541729047
     }
   ]
 }
