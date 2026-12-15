@@ -12,8 +12,8 @@
       "current_price": 0.15,
       "peak_price": 0.15,
       "entry_date": "2026-12-06T03:52:33.839738",
-      "trading_days_held": 8,
-      "last_update_date": "2026-12-14"
+      "trading_days_held": 9,
+      "last_update_date": "2026-12-15"
     },
     "0xd961e85c58d27699749eaa069e629519e2f4af701a7c2a02a486dca77e101fdc": {
       "ticker": "[YES] Will Manchester City win the 2026-27 U",
@@ -25,8 +25,8 @@
       "current_price": 0.0545,
       "peak_price": 0.0545,
       "entry_date": "2026-12-11T11:59:01.153411",
-      "trading_days_held": 3,
-      "last_update_date": "2026-12-14"
+      "trading_days_held": 4,
+      "last_update_date": "2026-12-15"
     },
     "0x6bac08e7f660a372953c845044e3636bba66b62e6bc01475a64d8c87f9fc43fd": {
       "ticker": "[YES] Will Chelsea win the 2026-27 English P",
@@ -38,8 +38,8 @@
       "current_price": 0.0225,
       "peak_price": 0.0225,
       "entry_date": "2026-12-13T09:57:52.134111",
-      "trading_days_held": 1,
-      "last_update_date": "2026-12-14"
+      "trading_days_held": 2,
+      "last_update_date": "2026-12-15"
     }
   },
   "closed_trades": [
@@ -1087,6 +1087,10 @@
     },
     {
       "date": "2026-12-14",
+      "equity": 11987.388582079646
+    },
+    {
+      "date": "2026-12-15",
       "equity": 11987.388582079646
     }
   ]
