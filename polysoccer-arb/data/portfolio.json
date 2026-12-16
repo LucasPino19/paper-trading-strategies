@@ -1,20 +1,7 @@
 {
   "initial_capital": 10000.0,
-  "cash": 4892.527200360414,
+  "cash": 7192.433149247789,
   "open_positions": {
-    "0xe5633102d81bb159b72bdd4edf3122e7cf7193df214e8493cb8cbc7a53bb79ee": {
-      "ticker": "[YES] Will Manchester United be relegated fr",
-      "direction": "YES",
-      "condition_id": "0xe5633102d81bb159b72bdd4edf3122e7cf7193df214e8493cb8cbc7a53bb79ee",
-      "entry_price": 0.15,
-      "shares": 15332.706325915828,
-      "entry_value": 2299.905948887374,
-      "current_price": 0.15,
-      "peak_price": 0.15,
-      "entry_date": "2026-12-06T03:52:33.839738",
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-15"
-    },
     "0xd961e85c58d27699749eaa069e629519e2f4af701a7c2a02a486dca77e101fdc": {
       "ticker": "[YES] Will Manchester City win the 2026-27 U",
       "direction": "YES",
@@ -25,8 +12,8 @@
       "current_price": 0.0545,
       "peak_price": 0.0545,
       "entry_date": "2026-12-11T11:59:01.153411",
-      "trading_days_held": 4,
-      "last_update_date": "2026-12-15"
+      "trading_days_held": 5,
+      "last_update_date": "2026-12-16"
     },
     "0x6bac08e7f660a372953c845044e3636bba66b62e6bc01475a64d8c87f9fc43fd": {
       "ticker": "[YES] Will Chelsea win the 2026-27 English P",
@@ -38,8 +25,8 @@
       "current_price": 0.0225,
       "peak_price": 0.0225,
       "entry_date": "2026-12-13T09:57:52.134111",
-      "trading_days_held": 2,
-      "last_update_date": "2026-12-15"
+      "trading_days_held": 3,
+      "last_update_date": "2026-12-16"
     }
   },
   "closed_trades": [
@@ -508,6 +495,19 @@
       "pnl_pct": 0.21212121212121213,
       "entry_date": "2026-12-04T11:29:47.359021",
       "exit_date": "2026-12-14T10:38:45.387541",
+      "exit_reason": "Max hold (10d)",
+      "trading_days_held": 10
+    },
+    {
+      "ticker": "[YES] Will Manchester United be relegated fr",
+      "entry_price": 0.15,
+      "exit_price": 0.15,
+      "shares": 15332.706325915828,
+      "entry_value": 2299.905948887374,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "entry_date": "2026-12-06T03:52:33.839738",
+      "exit_date": "2026-12-16T10:09:29.235952",
       "exit_reason": "Max hold (10d)",
       "trading_days_held": 10
     }
@@ -1092,6 +1092,10 @@
     {
       "date": "2026-12-15",
       "equity": 11987.388582079646
+    },
+    {
+      "date": "2026-12-16",
+      "equity": 11987.388582079648
     }
   ]
 }
