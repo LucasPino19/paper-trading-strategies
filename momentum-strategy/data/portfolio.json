@@ -1,35 +1,35 @@
 {
   "initial_capital": 10000.0,
-  "cash": 4219.784282231836,
+  "cash": 4670.306228451995,
   "open_positions": {
     "META": {
       "ticker": "META",
       "entry_price": 650.5999755859375,
       "shares": 2.2395885351283615,
       "entry_value": 1457.0762462770576,
-      "current_price": 659.1400146484375,
+      "current_price": 657.72,
       "peak_price": 687.3400268554688,
       "volume_spiked": false,
-      "trading_days_held": 6,
-      "last_update_date": "2026-12-15",
+      "trading_days_held": 7,
+      "last_update_date": "2026-12-16",
       "entry_date": "2026-12-08T03:42:31.629574",
       "sps_score": 64.1934027330211,
       "short_float_pct": 0,
       "float_shares_m": 0,
       "dtc": 0
     },
-    "AAPL": {
-      "ticker": "AAPL",
-      "entry_price": 352.2699890136719,
-      "shares": 5.238211764189786,
-      "entry_value": 1845.2648006224226,
-      "current_price": 332.6700134277344,
-      "peak_price": 352.2699890136719,
+    "AVGO": {
+      "ticker": "AVGO",
+      "entry_price": 349.95,
+      "shares": 3.6174747383041885,
+      "entry_value": 1265.9352846695508,
+      "current_price": 349.95,
+      "peak_price": 349.95,
       "volume_spiked": false,
-      "trading_days_held": 4,
-      "last_update_date": "2026-12-15",
-      "entry_date": "2026-12-10T05:11:13.899939",
-      "sps_score": 43.75582997205285,
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-16",
+      "entry_date": "2026-12-16T07:06:18.872950",
+      "sps_score": 57.36802931772411,
       "short_float_pct": 0,
       "float_shares_m": 0,
       "dtc": 0
@@ -1355,6 +1355,28 @@
       "pnl": -85.83358588715123,
       "pnl_pct": -0.06645084671254528,
       "exit_reason": "Stop loss: -6.6%"
+    },
+    {
+      "ticker": "AAPL",
+      "entry_price": 352.2699890136719,
+      "shares": 5.238211764189786,
+      "entry_value": 1845.2648006224226,
+      "current_price": 327.68,
+      "peak_price": 352.2699890136719,
+      "volume_spiked": false,
+      "trading_days_held": 5,
+      "last_update_date": "2026-12-16",
+      "entry_date": "2026-12-10T05:11:13.899939",
+      "sps_score": 43.75582997205285,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0,
+      "exit_price": 327.68,
+      "exit_date": "2026-12-16T07:06:19.045496",
+      "proceeds": 1716.457230889709,
+      "pnl": -128.80756973271355,
+      "pnl_pct": -0.0698043823787598,
+      "exit_reason": "Stop loss: -7.0%"
     }
   ],
   "equity_history": [
@@ -1921,6 +1943,10 @@
     {
       "date": "2026-12-15",
       "equity": 7438.582680013149
+    },
+    {
+      "date": "2026-12-16",
+      "equity": 7409.263684446171
     }
   ]
 }
