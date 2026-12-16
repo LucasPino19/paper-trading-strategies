@@ -1,13 +1,13 @@
 {
   "initial_capital": 10000.0,
-  "cash": 4670.306228451995,
+  "cash": 3269.2143599163965,
   "open_positions": {
     "META": {
       "ticker": "META",
       "entry_price": 650.5999755859375,
       "shares": 2.2395885351283615,
       "entry_value": 1457.0762462770576,
-      "current_price": 657.72,
+      "current_price": 677.9099731445312,
       "peak_price": 687.3400268554688,
       "volume_spiked": false,
       "trading_days_held": 7,
@@ -23,13 +23,29 @@
       "entry_price": 349.95,
       "shares": 3.6174747383041885,
       "entry_value": 1265.9352846695508,
-      "current_price": 349.95,
-      "peak_price": 349.95,
+      "current_price": 360.67999267578125,
+      "peak_price": 360.67999267578125,
       "volume_spiked": false,
       "trading_days_held": 1,
       "last_update_date": "2026-12-16",
       "entry_date": "2026-12-16T07:06:18.872950",
       "sps_score": 57.36802931772411,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0
+    },
+    "SMCI": {
+      "ticker": "SMCI",
+      "entry_price": 23.040000915527344,
+      "shares": 60.81127659987899,
+      "entry_value": 1401.0918685355985,
+      "current_price": 23.040000915527344,
+      "peak_price": 23.040000915527344,
+      "volume_spiked": false,
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-16",
+      "entry_date": "2026-12-16T22:16:41.006908",
+      "sps_score": 75.5183420228518,
       "short_float_pct": 0,
       "float_shares_m": 0,
       "dtc": 0
@@ -1946,7 +1962,7 @@
     },
     {
       "date": "2026-12-16",
-      "equity": 7409.263684446171
+      "equity": 7493.296394272041
     }
   ]
 }
