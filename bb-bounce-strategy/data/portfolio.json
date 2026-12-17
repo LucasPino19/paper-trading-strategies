@@ -7,11 +7,11 @@
       "entry_price": 258.4800109863281,
       "shares": 10.840797041236243,
       "entry_value": 2802.1293383192974,
-      "current_price": 255.67,
+      "current_price": 253.5,
       "peak_price": 258.4800109863281,
       "volume_spiked": false,
-      "trading_days_held": 3,
-      "last_update_date": "2026-12-16",
+      "trading_days_held": 4,
+      "last_update_date": "2026-12-17",
       "entry_date": "2026-12-12T11:22:47.032082",
       "sps_score": 36.99842833523355,
       "short_float_pct": 0,
@@ -955,6 +955,10 @@
     {
       "date": "2026-12-16",
       "equity": 9309.968368944565
+    },
+    {
+      "date": "2026-12-17",
+      "equity": 9286.443839365082
     }
   ]
 }
