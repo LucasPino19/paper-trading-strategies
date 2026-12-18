@@ -1,19 +1,35 @@
 {
   "initial_capital": 10000.0,
-  "cash": 6792.713379891216,
+  "cash": 4754.899365923851,
   "open_positions": {
     "V": {
       "ticker": "V",
       "entry_price": 409.3999938964844,
       "shares": 7.110803420852798,
       "entry_value": 2911.1628770962357,
-      "current_price": 418.96,
+      "current_price": 423.6400146484375,
       "peak_price": 439.7200012207031,
       "volume_spiked": false,
-      "trading_days_held": 18,
-      "last_update_date": "2026-12-17",
+      "trading_days_held": 19,
+      "last_update_date": "2026-12-18",
       "entry_date": "2026-11-24T05:27:06.242580",
       "sps_score": 32.31408776639801,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0
+    },
+    "MA": {
+      "ticker": "MA",
+      "entry_price": 645.77001953125,
+      "shares": 3.155634285169461,
+      "entry_value": 2037.8140139673649,
+      "current_price": 645.77001953125,
+      "peak_price": 645.77001953125,
+      "volume_spiked": false,
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-18",
+      "entry_date": "2026-12-18T00:54:42.730729",
+      "sps_score": 30.13586032524905,
       "short_float_pct": 0,
       "float_shares_m": 0,
       "dtc": 0
@@ -915,6 +931,10 @@
     {
       "date": "2026-12-17",
       "equity": 9771.855581091704
+    },
+    {
+      "date": "2026-12-18",
+      "equity": 9805.134245263454
     }
   ]
 }
