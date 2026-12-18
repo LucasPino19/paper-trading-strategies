@@ -8,11 +8,11 @@
       "entry_price": 0.737932,
       "shares": 6566.32723118428,
       "entry_value": 4895.263318070147,
-      "current_price": 0.794635,
+      "current_price": 0.768353,
       "peak_price": 0.819743,
       "entry_date": "2026-12-07T03:24:08.044413",
-      "trading_days_held": 10,
-      "last_update_date": "2026-12-17",
+      "trading_days_held": 11,
+      "last_update_date": "2026-12-18",
       "momentum_7d": 6.0082
     },
     "memecore": {
@@ -21,11 +21,11 @@
       "entry_price": 0.551633,
       "shares": 9601.453032360308,
       "entry_value": 5296.478340600014,
-      "current_price": 0.513492,
-      "peak_price": 0.551633,
+      "current_price": 0.55706,
+      "peak_price": 0.55706,
       "entry_date": "2026-12-14T09:58:18.771710",
-      "trading_days_held": 3,
-      "last_update_date": "2026-12-17",
+      "trading_days_held": 4,
+      "last_update_date": "2026-12-18",
       "momentum_7d": 11.8816
     },
     "ape-and-pepe": {
@@ -34,11 +34,11 @@
       "entry_price": 1.43e-06,
       "shares": 3703831007.412597,
       "entry_value": 5296.478340600014,
-      "current_price": 1.73e-06,
+      "current_price": 1.7e-06,
       "peak_price": 1.73e-06,
       "entry_date": "2026-12-14T09:58:18.771710",
-      "trading_days_held": 3,
-      "last_update_date": "2026-12-17",
+      "trading_days_held": 4,
+      "last_update_date": "2026-12-18",
       "momentum_7d": 0.4892
     },
     "banana-for-scale-2": {
@@ -47,11 +47,11 @@
       "entry_price": 0.00540084,
       "shares": 980676.7726131515,
       "entry_value": 5296.478340600012,
-      "current_price": 0.00524294,
+      "current_price": 0.00524705,
       "peak_price": 0.00540084,
       "entry_date": "2026-12-14T09:58:18.771710",
-      "trading_days_held": 3,
-      "last_update_date": "2026-12-17",
+      "trading_days_held": 4,
+      "last_update_date": "2026-12-18",
       "momentum_7d": 28.1675
     }
   },
@@ -1968,6 +1968,10 @@
     {
       "date": "2026-12-17",
       "equity": 21697.359880873068
+    },
+    {
+      "date": "2026-12-18",
+      "equity": 21836.015425610018
     }
   ],
   "last_rebalance": "2026-50"
