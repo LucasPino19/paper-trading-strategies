@@ -8,11 +8,11 @@
       "entry_price": 0.737932,
       "shares": 6566.32723118428,
       "entry_value": 4895.263318070147,
-      "current_price": 0.786321,
+      "current_price": 0.77198,
       "peak_price": 0.819743,
       "entry_date": "2026-12-07T03:24:08.044413",
-      "trading_days_held": 12,
-      "last_update_date": "2026-12-19",
+      "trading_days_held": 13,
+      "last_update_date": "2026-12-20",
       "momentum_7d": 6.0082
     },
     "memecore": {
@@ -24,8 +24,8 @@
       "current_price": 0.55706,
       "peak_price": 0.55706,
       "entry_date": "2026-12-14T09:58:18.771710",
-      "trading_days_held": 5,
-      "last_update_date": "2026-12-19",
+      "trading_days_held": 6,
+      "last_update_date": "2026-12-20",
       "momentum_7d": 11.8816
     },
     "ape-and-pepe": {
@@ -34,11 +34,11 @@
       "entry_price": 1.43e-06,
       "shares": 3703831007.412597,
       "entry_value": 5296.478340600014,
-      "current_price": 1.73e-06,
+      "current_price": 1.62e-06,
       "peak_price": 1.73e-06,
       "entry_date": "2026-12-14T09:58:18.771710",
-      "trading_days_held": 5,
-      "last_update_date": "2026-12-19",
+      "trading_days_held": 6,
+      "last_update_date": "2026-12-20",
       "momentum_7d": 0.4892
     },
     "banana-for-scale-2": {
@@ -50,8 +50,8 @@
       "current_price": 0.00511998,
       "peak_price": 0.00540084,
       "entry_date": "2026-12-14T09:58:18.771710",
-      "trading_days_held": 5,
-      "last_update_date": "2026-12-19",
+      "trading_days_held": 6,
+      "last_update_date": "2026-12-20",
       "momentum_7d": 28.1675
     }
   },
@@ -1976,6 +1976,10 @@
     {
       "date": "2026-12-19",
       "equity": 21940.499526026368
+    },
+    {
+      "date": "2026-12-20",
+      "equity": 21438.910416388564
     }
   ],
   "last_rebalance": "2026-50"
