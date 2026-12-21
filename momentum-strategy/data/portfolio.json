@@ -1,56 +1,7 @@
 {
   "initial_capital": 10000.0,
-  "cash": 3269.2143599163965,
-  "open_positions": {
-    "META": {
-      "ticker": "META",
-      "entry_price": 650.5999755859375,
-      "shares": 2.2395885351283615,
-      "entry_value": 1457.0762462770576,
-      "current_price": 714.25,
-      "peak_price": 714.25,
-      "volume_spiked": false,
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-18",
-      "entry_date": "2026-12-08T03:42:31.629574",
-      "sps_score": 64.1934027330211,
-      "short_float_pct": 0,
-      "float_shares_m": 0,
-      "dtc": 0
-    },
-    "AVGO": {
-      "ticker": "AVGO",
-      "entry_price": 349.95,
-      "shares": 3.6174747383041885,
-      "entry_value": 1265.9352846695508,
-      "current_price": 390.5050048828125,
-      "peak_price": 390.5050048828125,
-      "volume_spiked": false,
-      "trading_days_held": 3,
-      "last_update_date": "2026-12-18",
-      "entry_date": "2026-12-16T07:06:18.872950",
-      "sps_score": 57.36802931772411,
-      "short_float_pct": 0,
-      "float_shares_m": 0,
-      "dtc": 0
-    },
-    "SMCI": {
-      "ticker": "SMCI",
-      "entry_price": 23.040000915527344,
-      "shares": 60.81127659987899,
-      "entry_value": 1401.0918685355985,
-      "current_price": 25.799999237060547,
-      "peak_price": 25.799999237060547,
-      "volume_spiked": false,
-      "trading_days_held": 3,
-      "last_update_date": "2026-12-18",
-      "entry_date": "2026-12-16T22:16:41.006908",
-      "sps_score": 75.5183420228518,
-      "short_float_pct": 0,
-      "float_shares_m": 0,
-      "dtc": 0
-    }
-  },
+  "cash": 7941.983227790096,
+  "open_positions": {},
   "closed_trades": [
     {
       "ticker": "AVGO",
@@ -1393,6 +1344,72 @@
       "pnl": -128.80756973271355,
       "pnl_pct": -0.0698043823787598,
       "exit_reason": "Stop loss: -7.0%"
+    },
+    {
+      "ticker": "META",
+      "entry_price": 650.5999755859375,
+      "shares": 2.2395885351283615,
+      "entry_value": 1457.0762462770576,
+      "current_price": 722.489990234375,
+      "peak_price": 722.489990234375,
+      "volume_spiked": false,
+      "trading_days_held": 10,
+      "last_update_date": "2026-12-21",
+      "entry_date": "2026-12-08T03:42:31.629574",
+      "sps_score": 64.1934027330211,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0,
+      "exit_price": 722.489990234375,
+      "exit_date": "2026-12-21T22:11:09.173825",
+      "proceeds": 1618.080298873908,
+      "pnl": 161.00405259685044,
+      "pnl_pct": 0.11049802850621457,
+      "exit_reason": "Stop de tiempo: 10d \u2014 +11.0%"
+    },
+    {
+      "ticker": "AVGO",
+      "entry_price": 349.95,
+      "shares": 3.6174747383041885,
+      "entry_value": 1265.9352846695508,
+      "current_price": 399.7900085449219,
+      "peak_price": 399.7900085449219,
+      "volume_spiked": false,
+      "trading_days_held": 4,
+      "last_update_date": "2026-12-21",
+      "entry_date": "2026-12-16T07:06:18.872950",
+      "sps_score": 57.36802931772411,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0,
+      "exit_price": 399.7900085449219,
+      "exit_date": "2026-12-21T22:11:09.175334",
+      "proceeds": 1446.2302565376706,
+      "pnl": 180.29497186811977,
+      "pnl_pct": 0.14242037018123124,
+      "exit_reason": "Target +14.2% alcanzado"
+    },
+    {
+      "ticker": "SMCI",
+      "entry_price": 23.040000915527344,
+      "shares": 60.81127659987899,
+      "entry_value": 1401.0918685355985,
+      "current_price": 26.450000762939453,
+      "peak_price": 26.450000762939453,
+      "volume_spiked": false,
+      "trading_days_held": 4,
+      "last_update_date": "2026-12-21",
+      "entry_date": "2026-12-16T22:16:41.006908",
+      "sps_score": 75.5183420228518,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0,
+      "exit_price": 26.450000762939453,
+      "exit_date": "2026-12-21T22:11:09.176816",
+      "proceeds": 1608.4583124621213,
+      "pnl": 207.36644392652283,
+      "pnl_pct": 0.14800345971835474,
+      "exit_reason": "Target +14.8% alcanzado"
     }
   ],
   "equity_history": [
@@ -1971,6 +1988,10 @@
     {
       "date": "2026-12-18",
       "equity": 7850.413351358312
+    },
+    {
+      "date": "2026-12-21",
+      "equity": 7941.983227790096
     }
   ]
 }
