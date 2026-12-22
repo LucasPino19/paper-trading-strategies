@@ -1,17 +1,17 @@
 {
   "initial_capital": 10000.0,
-  "cash": 6691.778168352423,
+  "cash": 4684.2447178466955,
   "open_positions": {
     "ABBV": {
       "ticker": "ABBV",
       "entry_price": 286.5799865722656,
       "shares": 7.082111476559136,
       "entry_value": 2029.5914118556057,
-      "current_price": 287.3299865722656,
-      "peak_price": 287.3299865722656,
+      "current_price": 288.3699951171875,
+      "peak_price": 288.3699951171875,
       "volume_spiked": false,
-      "trading_days_held": 5,
-      "last_update_date": "2026-12-21",
+      "trading_days_held": 6,
+      "last_update_date": "2026-12-22",
       "entry_date": "2026-12-15T10:55:57.294541",
       "sps_score": 9.073164871813605,
       "short_float_pct": 0,
@@ -23,13 +23,29 @@
       "entry_price": 290.41,
       "shares": 6.8873220138163225,
       "entry_value": 2000.1471860323984,
-      "current_price": 305.92999267578125,
-      "peak_price": 305.92999267578125,
+      "current_price": 307.3500061035156,
+      "peak_price": 307.3500061035156,
       "volume_spiked": false,
-      "trading_days_held": 4,
-      "last_update_date": "2026-12-21",
+      "trading_days_held": 5,
+      "last_update_date": "2026-12-22",
       "entry_date": "2026-12-16T06:43:14.950794",
       "sps_score": 8.538701445749762,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0
+    },
+    "AMD": {
+      "ticker": "AMD",
+      "entry_price": 470.54998779296875,
+      "shares": 4.266355334364594,
+      "entry_value": 2007.5334505057267,
+      "current_price": 470.54998779296875,
+      "peak_price": 470.54998779296875,
+      "volume_spiked": false,
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-22",
+      "entry_date": "2026-12-22T19:58:36.179037",
+      "sps_score": 77.13823071281588,
       "short_float_pct": 0,
       "float_shares_m": 0,
       "dtc": 0
@@ -1651,6 +1667,10 @@
     {
       "date": "2026-12-21",
       "equity": 10833.719537058023
+    },
+    {
+      "date": "2026-12-22",
+      "equity": 10850.865083250483
     }
   ]
 }
