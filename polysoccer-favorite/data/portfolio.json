@@ -12,8 +12,8 @@
       "current_price": 0.605,
       "peak_price": 0.605,
       "entry_date": "2026-12-13T09:49:35.517132",
-      "trading_days_held": 8,
-      "last_update_date": "2026-12-21"
+      "trading_days_held": 9,
+      "last_update_date": "2026-12-22"
     },
     "0x39801c351648b08ba814d709d6651212b174520f8f3a2bb6d379ddf1e281ae15": {
       "ticker": "[YES] Clippers vs. Spurs",
@@ -25,8 +25,8 @@
       "current_price": 0.695,
       "peak_price": 0.695,
       "entry_date": "2026-12-13T09:49:35.517132",
-      "trading_days_held": 8,
-      "last_update_date": "2026-12-21"
+      "trading_days_held": 9,
+      "last_update_date": "2026-12-22"
     },
     "0x7fdac51f6fe44fd5970de14a00b3af0a333ebb875cfc6d7d76cc9e36cd074769": {
       "ticker": "[YES] Rams vs. 49ers",
@@ -38,8 +38,8 @@
       "current_price": 0.695,
       "peak_price": 0.695,
       "entry_date": "2026-12-13T09:49:35.517132",
-      "trading_days_held": 8,
-      "last_update_date": "2026-12-21"
+      "trading_days_held": 9,
+      "last_update_date": "2026-12-22"
     },
     "0xcfaa352a2fa15a51ba8f6cbe3b08d1ba5f520cec395b18c3836ca650cb60b303": {
       "ticker": "[YES] Spurs vs. Cavaliers",
@@ -51,8 +51,8 @@
       "current_price": 0.645,
       "peak_price": 0.645,
       "entry_date": "2026-12-15T16:16:58.944982",
-      "trading_days_held": 6,
-      "last_update_date": "2026-12-21"
+      "trading_days_held": 7,
+      "last_update_date": "2026-12-22"
     },
     "0x02b0901379ff9aad7f590cde5fb1587b70000300000000000000000000000100": {
       "ticker": "[YES] Will Northampton Town FC vs. Exeter Ci",
@@ -64,8 +64,8 @@
       "current_price": 0.705,
       "peak_price": 0.705,
       "entry_date": "2026-12-15T16:16:58.944982",
-      "trading_days_held": 6,
-      "last_update_date": "2026-12-21"
+      "trading_days_held": 7,
+      "last_update_date": "2026-12-22"
     }
   },
   "closed_trades": [
@@ -2100,6 +2100,10 @@
     },
     {
       "date": "2026-12-21",
+      "equity": 9901.875997884983
+    },
+    {
+      "date": "2026-12-22",
       "equity": 9901.875997884983
     }
   ]
