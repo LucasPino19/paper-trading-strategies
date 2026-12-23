@@ -1,21 +1,7 @@
 {
   "initial_capital": 10000.0,
-  "cash": 9589.910865663718,
-  "open_positions": {
-    "0x6bac08e7f660a372953c845044e3636bba66b62e6bc01475a64d8c87f9fc43fd": {
-      "ticker": "[YES] Will Chelsea win the 2026-27 English P",
-      "direction": "YES",
-      "condition_id": "0x6bac08e7f660a372953c845044e3636bba66b62e6bc01475a64d8c87f9fc43fd",
-      "entry_price": 0.0225,
-      "shares": 106554.56517404132,
-      "entry_value": 2397.4777164159295,
-      "current_price": 0.0225,
-      "peak_price": 0.0225,
-      "entry_date": "2026-12-13T09:57:52.134111",
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-22"
-    }
-  },
+  "cash": 11987.388582079648,
+  "open_positions": {},
   "closed_trades": [
     {
       "ticker": "[YES] Will Manchester City win the 2026-27 E",
@@ -508,6 +494,19 @@
       "pnl_pct": 0.0,
       "entry_date": "2026-12-11T11:59:01.153411",
       "exit_date": "2026-12-21T01:58:11.936063",
+      "exit_reason": "Max hold (10d)",
+      "trading_days_held": 10
+    },
+    {
+      "ticker": "[YES] Will Chelsea win the 2026-27 English P",
+      "entry_price": 0.0225,
+      "exit_price": 0.0225,
+      "shares": 106554.56517404132,
+      "entry_value": 2397.4777164159295,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "entry_date": "2026-12-13T09:57:52.134111",
+      "exit_date": "2026-12-23T03:16:02.079294",
       "exit_reason": "Max hold (10d)",
       "trading_days_held": 10
     }
@@ -1119,6 +1118,10 @@
     },
     {
       "date": "2026-12-22",
+      "equity": 11987.388582079648
+    },
+    {
+      "date": "2026-12-23",
       "equity": 11987.388582079648
     }
   ]
