@@ -1,6 +1,6 @@
 {
   "initial_capital": 10000.0,
-  "cash": 3960.7503991539943,
+  "cash": 0.0,
   "open_positions": {
     "0xcfaa352a2fa15a51ba8f6cbe3b08d1ba5f520cec395b18c3836ca650cb60b303": {
       "ticker": "[YES] Spurs vs. Cavaliers",
@@ -12,8 +12,8 @@
       "current_price": 0.645,
       "peak_price": 0.645,
       "entry_date": "2026-12-15T16:16:58.944982",
-      "trading_days_held": 8,
-      "last_update_date": "2026-12-23"
+      "trading_days_held": 9,
+      "last_update_date": "2026-12-24"
     },
     "0x02b0901379ff9aad7f590cde5fb1587b70000300000000000000000000000100": {
       "ticker": "[YES] Will Northampton Town FC vs. Exeter Ci",
@@ -25,8 +25,8 @@
       "current_price": 0.705,
       "peak_price": 0.705,
       "entry_date": "2026-12-15T16:16:58.944982",
-      "trading_days_held": 8,
-      "last_update_date": "2026-12-23"
+      "trading_days_held": 9,
+      "last_update_date": "2026-12-24"
     },
     "0x01b8d057f0c4441b0fe88cca6db150620a000000000000000000000000000000": {
       "ticker": "[YES] Boxing: Jake Paul vs. C\u00e9dric Doumb\u00e9",
@@ -35,11 +35,37 @@
       "entry_price": 0.705,
       "shares": 2809.0428362794287,
       "entry_value": 1980.3751995769971,
-      "current_price": 0.705,
-      "peak_price": 0.705,
+      "current_price": 0.715,
+      "peak_price": 0.715,
       "entry_date": "2026-12-23T02:58:39.603754",
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-24"
+    },
+    "0x011a9649102f9aa0f6e91804bc92d14fba000000000000000000000000000000": {
+      "ticker": "[YES] Trail Blazers vs. Celtics",
+      "direction": "YES",
+      "condition_id": "0x011a9649102f9aa0f6e91804bc92d14fba000000000000000000000000000000",
+      "entry_price": 0.715,
+      "shares": 2777.6129863630154,
+      "entry_value": 1985.9932852495558,
+      "current_price": 0.715,
+      "peak_price": 0.715,
+      "entry_date": "2026-12-24T02:57:25.039797",
       "trading_days_held": 0,
-      "last_update_date": "2026-12-23"
+      "last_update_date": "2026-12-24"
+    },
+    "0x017239318f758ab32892bdc02c60dbf0d0000000000000000000000000000000": {
+      "ticker": "[YES] Thunder vs. Pelicans",
+      "direction": "YES",
+      "condition_id": "0x017239318f758ab32892bdc02c60dbf0d0000000000000000000000000000000",
+      "entry_price": 0.665,
+      "shares": 2969.5595697811104,
+      "entry_value": 1974.7571139044385,
+      "current_price": 0.665,
+      "peak_price": 0.665,
+      "entry_date": "2026-12-24T02:57:25.039797",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-24"
     }
   },
   "closed_trades": [
@@ -2122,6 +2148,10 @@
     {
       "date": "2026-12-23",
       "equity": 9901.875997884985
+    },
+    {
+      "date": "2026-12-24",
+      "equity": 9929.966426247778
     }
   ]
 }
