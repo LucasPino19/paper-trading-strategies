@@ -1,6 +1,6 @@
 {
   "initial_capital": 10000.0,
-  "cash": 5936.605295306541,
+  "cash": 4155.6237067145785,
   "open_positions": {
     "MSFT": {
       "ticker": "MSFT",
@@ -10,8 +10,8 @@
       "current_price": 466.6300048828125,
       "peak_price": 466.6300048828125,
       "volume_spiked": false,
-      "trading_days_held": 5,
-      "last_update_date": "2026-12-24",
+      "trading_days_held": 6,
+      "last_update_date": "2026-12-25",
       "entry_date": "2026-12-17T00:29:45.550838",
       "sps_score": 9.007485331857236,
       "short_float_pct": 0,
@@ -26,10 +26,26 @@
       "current_price": 292.9100036621094,
       "peak_price": 292.9100036621094,
       "volume_spiked": false,
-      "trading_days_held": 4,
-      "last_update_date": "2026-12-24",
+      "trading_days_held": 5,
+      "last_update_date": "2026-12-25",
       "entry_date": "2026-12-18T22:17:33.205909",
       "sps_score": 31.512746841300704,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0
+    },
+    "QQQ": {
+      "ticker": "QQQ",
+      "entry_price": 680.8400268554688,
+      "shares": 2.6158591127751594,
+      "entry_value": 1780.9815885919622,
+      "current_price": 680.8400268554688,
+      "peak_price": 680.8400268554688,
+      "volume_spiked": false,
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-25",
+      "entry_date": "2026-12-25T23:08:04.092903",
+      "sps_score": 23.765893602986715,
       "short_float_pct": 0,
       "float_shares_m": 0,
       "dtc": 0
@@ -1906,6 +1922,10 @@
     },
     {
       "date": "2026-12-24",
+      "equity": 10375.161952756283
+    },
+    {
+      "date": "2026-12-25",
       "equity": 10375.161952756283
     }
   ]
