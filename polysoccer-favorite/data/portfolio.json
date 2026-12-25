@@ -2,32 +2,6 @@
   "initial_capital": 10000.0,
   "cash": 0.0,
   "open_positions": {
-    "0xcfaa352a2fa15a51ba8f6cbe3b08d1ba5f520cec395b18c3836ca650cb60b303": {
-      "ticker": "[YES] Spurs vs. Cavaliers",
-      "direction": "YES",
-      "condition_id": "0xcfaa352a2fa15a51ba8f6cbe3b08d1ba5f520cec395b18c3836ca650cb60b303",
-      "entry_price": 0.645,
-      "shares": 3070.3491466310034,
-      "entry_value": 1980.3751995769971,
-      "current_price": 0.645,
-      "peak_price": 0.645,
-      "entry_date": "2026-12-15T16:16:58.944982",
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-24"
-    },
-    "0x02b0901379ff9aad7f590cde5fb1587b70000300000000000000000000000100": {
-      "ticker": "[YES] Will Northampton Town FC vs. Exeter Ci",
-      "direction": "YES",
-      "condition_id": "0x02b0901379ff9aad7f590cde5fb1587b70000300000000000000000000000100",
-      "entry_price": 0.705,
-      "shares": 2809.042836279426,
-      "entry_value": 1980.3751995769953,
-      "current_price": 0.705,
-      "peak_price": 0.705,
-      "entry_date": "2026-12-15T16:16:58.944982",
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-24"
-    },
     "0x01b8d057f0c4441b0fe88cca6db150620a000000000000000000000000000000": {
       "ticker": "[YES] Boxing: Jake Paul vs. C\u00e9dric Doumb\u00e9",
       "direction": "YES",
@@ -38,8 +12,8 @@
       "current_price": 0.715,
       "peak_price": 0.715,
       "entry_date": "2026-12-23T02:58:39.603754",
-      "trading_days_held": 1,
-      "last_update_date": "2026-12-24"
+      "trading_days_held": 2,
+      "last_update_date": "2026-12-25"
     },
     "0x011a9649102f9aa0f6e91804bc92d14fba000000000000000000000000000000": {
       "ticker": "[YES] Trail Blazers vs. Celtics",
@@ -51,8 +25,8 @@
       "current_price": 0.715,
       "peak_price": 0.715,
       "entry_date": "2026-12-24T02:57:25.039797",
-      "trading_days_held": 0,
-      "last_update_date": "2026-12-24"
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-25"
     },
     "0x017239318f758ab32892bdc02c60dbf0d0000000000000000000000000000000": {
       "ticker": "[YES] Thunder vs. Pelicans",
@@ -64,8 +38,34 @@
       "current_price": 0.665,
       "peak_price": 0.665,
       "entry_date": "2026-12-24T02:57:25.039797",
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-25"
+    },
+    "0x01c2975dab243391bcf5e7672deb18948d000000000000000000000000000000": {
+      "ticker": "[YES] Texans vs. Eagles",
+      "direction": "YES",
+      "condition_id": "0x01c2975dab243391bcf5e7672deb18948d000000000000000000000000000000",
+      "entry_price": 0.775,
+      "shares": 2562.5719809671687,
+      "entry_value": 1985.9932852495558,
+      "current_price": 0.775,
+      "peak_price": 0.775,
+      "entry_date": "2026-12-25T02:49:19.286031",
       "trading_days_held": 0,
-      "last_update_date": "2026-12-24"
+      "last_update_date": "2026-12-25"
+    },
+    "0x01e274063c653cce34cdf8c2a2ee1aa728000000000000000000000000000000": {
+      "ticker": "[YES] Texans vs. Eagles: O/U 38.5",
+      "direction": "YES",
+      "condition_id": "0x01e274063c653cce34cdf8c2a2ee1aa728000000000000000000000000000000",
+      "entry_price": 0.8,
+      "shares": 2468.4463923805456,
+      "entry_value": 1974.7571139044367,
+      "current_price": 0.8,
+      "peak_price": 0.8,
+      "entry_date": "2026-12-25T02:49:19.286031",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-25"
     }
   },
   "closed_trades": [
@@ -1342,6 +1342,32 @@
       "exit_date": "2026-12-23T02:58:39.603739",
       "exit_reason": "Max hold (10d)",
       "trading_days_held": 10
+    },
+    {
+      "ticker": "[YES] Spurs vs. Cavaliers",
+      "entry_price": 0.645,
+      "exit_price": 0.645,
+      "shares": 3070.3491466310034,
+      "entry_value": 1980.3751995769971,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "entry_date": "2026-12-15T16:16:58.944982",
+      "exit_date": "2026-12-25T02:49:19.286010",
+      "exit_reason": "Max hold (10d)",
+      "trading_days_held": 10
+    },
+    {
+      "ticker": "[YES] Will Northampton Town FC vs. Exeter Ci",
+      "entry_price": 0.705,
+      "exit_price": 0.705,
+      "shares": 2809.042836279426,
+      "entry_value": 1980.3751995769953,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "entry_date": "2026-12-15T16:16:58.944982",
+      "exit_date": "2026-12-25T02:49:19.286018",
+      "exit_reason": "Max hold (10d)",
+      "trading_days_held": 10
     }
   ],
   "equity_history": [
@@ -2151,6 +2177,10 @@
     },
     {
       "date": "2026-12-24",
+      "equity": 9929.966426247778
+    },
+    {
+      "date": "2026-12-25",
       "equity": 9929.966426247778
     }
   ]
