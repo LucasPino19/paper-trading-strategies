@@ -12,8 +12,8 @@
       "current_price": 0.715,
       "peak_price": 0.715,
       "entry_date": "2026-12-23T02:58:39.603754",
-      "trading_days_held": 2,
-      "last_update_date": "2026-12-25"
+      "trading_days_held": 3,
+      "last_update_date": "2026-12-26"
     },
     "0x011a9649102f9aa0f6e91804bc92d14fba000000000000000000000000000000": {
       "ticker": "[YES] Trail Blazers vs. Celtics",
@@ -25,8 +25,8 @@
       "current_price": 0.715,
       "peak_price": 0.715,
       "entry_date": "2026-12-24T02:57:25.039797",
-      "trading_days_held": 1,
-      "last_update_date": "2026-12-25"
+      "trading_days_held": 2,
+      "last_update_date": "2026-12-26"
     },
     "0x017239318f758ab32892bdc02c60dbf0d0000000000000000000000000000000": {
       "ticker": "[YES] Thunder vs. Pelicans",
@@ -38,8 +38,8 @@
       "current_price": 0.665,
       "peak_price": 0.665,
       "entry_date": "2026-12-24T02:57:25.039797",
-      "trading_days_held": 1,
-      "last_update_date": "2026-12-25"
+      "trading_days_held": 2,
+      "last_update_date": "2026-12-26"
     },
     "0x01c2975dab243391bcf5e7672deb18948d000000000000000000000000000000": {
       "ticker": "[YES] Texans vs. Eagles",
@@ -51,8 +51,8 @@
       "current_price": 0.775,
       "peak_price": 0.775,
       "entry_date": "2026-12-25T02:49:19.286031",
-      "trading_days_held": 0,
-      "last_update_date": "2026-12-25"
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-26"
     },
     "0x01e274063c653cce34cdf8c2a2ee1aa728000000000000000000000000000000": {
       "ticker": "[YES] Texans vs. Eagles: O/U 38.5",
@@ -64,8 +64,8 @@
       "current_price": 0.8,
       "peak_price": 0.8,
       "entry_date": "2026-12-25T02:49:19.286031",
-      "trading_days_held": 0,
-      "last_update_date": "2026-12-25"
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-26"
     }
   },
   "closed_trades": [
@@ -2181,6 +2181,10 @@
     },
     {
       "date": "2026-12-25",
+      "equity": 9929.966426247778
+    },
+    {
+      "date": "2026-12-26",
       "equity": 9929.966426247778
     }
   ]
