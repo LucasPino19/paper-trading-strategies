@@ -7,11 +7,11 @@
       "entry_price": 687.3400268554688,
       "shares": 3.2715448087541796,
       "entry_value": 2248.663696707967,
-      "current_price": 736.8900146484375,
+      "current_price": 729.1099853515625,
       "peak_price": 736.8900146484375,
       "volume_spiked": false,
-      "trading_days_held": 10,
-      "last_update_date": "2026-12-25",
+      "trading_days_held": 11,
+      "last_update_date": "2026-12-28",
       "entry_date": "2026-12-12T07:10:34.898101",
       "sps_score": 9.535932258761168,
       "short_float_pct": 0,
@@ -23,11 +23,11 @@
       "entry_price": 350.79998779296875,
       "shares": 4.487071386742867,
       "entry_value": 1574.064587695577,
-      "current_price": 398.3800048828125,
-      "peak_price": 399.7900085449219,
+      "current_price": 404.1199951171875,
+      "peak_price": 404.1199951171875,
       "volume_spiked": false,
-      "trading_days_held": 10,
-      "last_update_date": "2026-12-25",
+      "trading_days_held": 11,
+      "last_update_date": "2026-12-28",
       "entry_date": "2026-12-12T07:10:34.955959",
       "sps_score": 7.087469929948086,
       "short_float_pct": 0,
@@ -39,11 +39,11 @@
       "entry_price": 480.5899963378906,
       "shares": 3.4075564548644874,
       "entry_value": 1637.6375441644796,
-      "current_price": 481.1000061035156,
-      "peak_price": 481.1000061035156,
+      "current_price": 484.1300048828125,
+      "peak_price": 484.1300048828125,
       "volume_spiked": false,
-      "trading_days_held": 3,
-      "last_update_date": "2026-12-25",
+      "trading_days_held": 4,
+      "last_update_date": "2026-12-28",
       "entry_date": "2026-12-23T20:06:19.783987",
       "sps_score": 18.36633543293967,
       "short_float_pct": 0,
@@ -1617,6 +1617,10 @@
     {
       "date": "2026-12-25",
       "equity": 9658.857923956537
+    },
+    {
+      "date": "2026-12-28",
+      "equity": 9669.485847337863
     }
   ]
 }
