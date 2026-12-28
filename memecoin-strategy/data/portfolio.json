@@ -2,70 +2,57 @@
   "initial_capital": 10000.0,
   "cash": 0.0,
   "open_positions": {
-    "ape-and-pepe": {
-      "ticker": "APEPE",
-      "name": "Ape and Pepe",
-      "entry_price": 1.43e-06,
-      "shares": 2647980764.8458977,
-      "entry_value": 5296.478340600014,
-      "current_price": 1.69e-06,
-      "peak_price": 1.86e-06,
-      "entry_date": "2026-12-14T09:58:18.771710",
-      "trading_days_held": 13,
-      "last_update_date": "2026-12-27",
-      "momentum_7d": 0.4892
-    },
-    "useless-3": {
-      "ticker": "USELESS",
-      "name": "Useless Coin",
-      "entry_price": 0.128238,
-      "shares": 33038.32891774229,
-      "entry_value": 4236.769223753436,
-      "current_price": 0.124822,
-      "peak_price": 0.13158,
-      "entry_date": "2026-12-21T01:12:42.150742",
-      "trading_days_held": 6,
-      "last_update_date": "2026-12-27",
-      "momentum_7d": 63.9745
-    },
-    "non-playable-coin": {
-      "ticker": "NPC",
-      "name": "Non-Playable Coin",
-      "entry_price": 0.00962748,
-      "shares": 440070.425880234,
-      "entry_value": 4236.769223753436,
-      "current_price": 0.00901837,
-      "peak_price": 0.00962748,
-      "entry_date": "2026-12-21T01:12:42.150742",
-      "trading_days_held": 6,
-      "last_update_date": "2026-12-27",
-      "momentum_7d": 11.6224
-    },
     "spx6900": {
       "ticker": "SPX",
       "name": "SPX6900",
       "entry_price": 0.24415,
-      "shares": 17353.140379903485,
-      "entry_value": 4236.769223753436,
-      "current_price": 0.262446,
-      "peak_price": 0.268605,
+      "shares": 19220.516349223435,
+      "entry_value": 4746.054937114127,
+      "current_price": 0.272728,
+      "peak_price": 0.272728,
       "entry_date": "2026-12-21T01:12:42.150742",
-      "trading_days_held": 6,
-      "last_update_date": "2026-12-27",
+      "trading_days_held": 7,
+      "last_update_date": "2026-12-28",
       "momentum_7d": 4.6373
     },
-    "fartcoin": {
-      "ticker": "FARTCOIN",
-      "name": "Fartcoin",
-      "entry_price": 0.065548,
-      "shares": 64636.132662376214,
-      "entry_value": 4236.769223753436,
-      "current_price": 0.065506,
-      "peak_price": 0.069132,
-      "entry_date": "2026-12-21T01:12:42.150742",
-      "trading_days_held": 6,
-      "last_update_date": "2026-12-27",
-      "momentum_7d": 13.5522
+    "bianrensheng": {
+      "ticker": "\u5e01\u5b89\u4eba\u751f",
+      "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+      "entry_price": 0.556611,
+      "shares": 9417.659699307074,
+      "entry_value": 5241.972982891009,
+      "current_price": 0.556611,
+      "peak_price": 0.556611,
+      "entry_date": "2026-12-28T02:05:33.840979",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-28",
+      "momentum_7d": 13.8906
+    },
+    "comedian": {
+      "ticker": "BAN",
+      "name": "Comedian",
+      "entry_price": 0.053084,
+      "shares": 98748.643336806,
+      "entry_value": 5241.972982891009,
+      "current_price": 0.053084,
+      "peak_price": 0.053084,
+      "entry_date": "2026-12-28T02:05:33.840979",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-28",
+      "momentum_7d": 13.973
+    },
+    "cash-cat": {
+      "ticker": "CASHCAT",
+      "name": "Cash Cat",
+      "entry_price": 0.051635,
+      "shares": 101519.76339480991,
+      "entry_value": 5241.972982891009,
+      "current_price": 0.051635,
+      "peak_price": 0.051635,
+      "entry_date": "2026-12-28T02:05:33.840979",
+      "trading_days_held": 0,
+      "last_update_date": "2026-12-28",
+      "momentum_7d": 1.5065
     }
   },
   "closed_trades": [
@@ -1238,6 +1225,58 @@
       "exit_date": "2026-12-21T01:12:42.150742",
       "exit_reason": "Rebalanceo semanal \u2014 sali\u00f3 del top",
       "trading_days_held": 7
+    },
+    {
+      "ticker": "ape-and-pepe",
+      "entry_price": 1.43e-06,
+      "exit_price": 1.6e-06,
+      "shares": 2647980764.8458977,
+      "entry_value": 5296.478340600014,
+      "pnl": 450.1567300238022,
+      "pnl_pct": 0.11888111888111877,
+      "entry_date": "2026-12-14T09:58:18.771710",
+      "exit_date": "2026-12-28T02:05:33.840979",
+      "exit_reason": "Rebalanceo semanal \u2014 sali\u00f3 del top",
+      "trading_days_held": 14
+    },
+    {
+      "ticker": "fartcoin",
+      "entry_price": 0.065548,
+      "exit_price": 0.06524,
+      "shares": 64636.132662376214,
+      "entry_value": 4236.769223753436,
+      "pnl": -19.907928860011154,
+      "pnl_pct": -0.004698846646731996,
+      "entry_date": "2026-12-21T01:12:42.150742",
+      "exit_date": "2026-12-28T02:05:33.840979",
+      "exit_reason": "Rebalanceo semanal \u2014 sali\u00f3 del top",
+      "trading_days_held": 7
+    },
+    {
+      "ticker": "non-playable-coin",
+      "entry_price": 0.00962748,
+      "exit_price": 0.00929923,
+      "shares": 440070.425880234,
+      "entry_value": 4236.769223753436,
+      "pnl": -144.45311729518698,
+      "pnl_pct": -0.03409511107787296,
+      "entry_date": "2026-12-21T01:12:42.150742",
+      "exit_date": "2026-12-28T02:05:33.840979",
+      "exit_reason": "Rebalanceo semanal \u2014 sali\u00f3 del top",
+      "trading_days_held": 7
+    },
+    {
+      "ticker": "useless-3",
+      "entry_price": 0.128238,
+      "exit_price": 0.111666,
+      "shares": 33038.32891774229,
+      "entry_value": 4236.769223753436,
+      "pnl": -547.5111868248249,
+      "pnl_pct": -0.12922846582136333,
+      "entry_date": "2026-12-21T01:12:42.150742",
+      "exit_date": "2026-12-28T02:05:33.840979",
+      "exit_reason": "Rebalanceo semanal \u2014 sali\u00f3 del top",
+      "trading_days_held": 7
     }
   ],
   "equity_history": [
@@ -2060,7 +2099,11 @@
     {
       "date": "2026-12-27",
       "equity": 21356.032497731285
+    },
+    {
+      "date": "2026-12-28",
+      "equity": 20967.891931564038
     }
   ],
-  "last_rebalance": "2026-51"
+  "last_rebalance": "2026-52"
 }
