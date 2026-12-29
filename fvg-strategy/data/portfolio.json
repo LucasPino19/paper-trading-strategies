@@ -1,35 +1,35 @@
 {
   "initial_capital": 10000.0,
-  "cash": 6760.79056337251,
+  "cash": 6876.025759908049,
   "open_positions": {
-    "JPM": {
-      "ticker": "JPM",
-      "entry_price": 290.41,
-      "shares": 6.8873220138163225,
-      "entry_value": 2000.1471860323984,
-      "current_price": 311.4200134277344,
-      "peak_price": 311.5,
-      "volume_spiked": false,
-      "trading_days_held": 9,
-      "last_update_date": "2026-12-28",
-      "entry_date": "2026-12-16T06:43:14.950794",
-      "sps_score": 8.538701445749762,
-      "short_float_pct": 0,
-      "float_shares_m": 0,
-      "dtc": 0
-    },
     "AMD": {
       "ticker": "AMD",
       "entry_price": 470.54998779296875,
       "shares": 4.266355334364594,
       "entry_value": 2007.5334505057267,
-      "current_price": 484.1300048828125,
+      "current_price": 475.2099914550781,
       "peak_price": 484.1300048828125,
       "volume_spiked": false,
-      "trading_days_held": 5,
-      "last_update_date": "2026-12-28",
+      "trading_days_held": 6,
+      "last_update_date": "2026-12-29",
       "entry_date": "2026-12-22T19:58:36.179037",
       "sps_score": 77.13823071281588,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0
+    },
+    "GOOGL": {
+      "ticker": "GOOGL",
+      "entry_price": 285.75,
+      "shares": 7.09794284868505,
+      "entry_value": 2028.237169011753,
+      "current_price": 285.75,
+      "peak_price": 285.75,
+      "volume_spiked": false,
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-29",
+      "entry_date": "2026-12-29T20:54:41.903753",
+      "sps_score": 1.1901407014344372,
       "short_float_pct": 0,
       "float_shares_m": 0,
       "dtc": 0
@@ -1091,6 +1091,28 @@
       "pnl": 46.954433670209255,
       "pnl_pct": 0.023134919371421644,
       "exit_reason": "Stop de tiempo: 10d \u2014 +2.3%"
+    },
+    {
+      "ticker": "JPM",
+      "entry_price": 290.41,
+      "shares": 6.8873220138163225,
+      "entry_value": 2000.1471860323984,
+      "current_price": 311.2200012207031,
+      "peak_price": 311.5,
+      "volume_spiked": false,
+      "trading_days_held": 10,
+      "last_update_date": "2026-12-29",
+      "entry_date": "2026-12-16T06:43:14.950794",
+      "sps_score": 8.538701445749762,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0,
+      "exit_price": 311.2200012207031,
+      "exit_date": "2026-12-29T20:54:42.153378",
+      "proceeds": 2143.4723655472912,
+      "pnl": 143.32517951489285,
+      "pnl_pct": 0.07165731627940869,
+      "exit_reason": "Stop de tiempo: 10d \u2014 +7.2%"
     }
   ],
   "equity_history": [
@@ -1693,6 +1715,10 @@
     {
       "date": "2026-12-28",
       "equity": 10971.111106254064
+    },
+    {
+      "date": "2026-12-29",
+      "equity": 10931.677610907527
     }
   ]
 }
