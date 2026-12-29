@@ -1,17 +1,17 @@
 {
   "initial_capital": 10000.0,
-  "cash": 5195.575428494974,
+  "cash": 3636.9027999464824,
   "open_positions": {
     "MSFT": {
       "ticker": "MSFT",
       "entry_price": 458.57000732421875,
       "shares": 3.5817937341977664,
       "entry_value": 1642.5031789249106,
-      "current_price": 463.7300109863281,
+      "current_price": 461.8399963378906,
       "peak_price": 476.8800048828125,
       "volume_spiked": false,
-      "trading_days_held": 15,
-      "last_update_date": "2026-12-28",
+      "trading_days_held": 16,
+      "last_update_date": "2026-12-29",
       "entry_date": "2026-12-08T03:42:37.912422",
       "sps_score": 44.33812422822649,
       "short_float_pct": 0,
@@ -23,13 +23,29 @@
       "entry_price": 65.9000015258789,
       "shares": 23.597801711884863,
       "entry_value": 1555.0951688206003,
-      "current_price": 63.599998474121094,
+      "current_price": 62.61000061035156,
       "peak_price": 65.9000015258789,
       "volume_spiked": false,
-      "trading_days_held": 3,
-      "last_update_date": "2026-12-28",
+      "trading_days_held": 4,
+      "last_update_date": "2026-12-29",
       "entry_date": "2026-12-24T20:09:56.431562",
       "sps_score": 24.38337792722952,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0
+    },
+    "GS": {
+      "ticker": "GS",
+      "entry_price": 813.6199951171875,
+      "shares": 1.9157255695565756,
+      "entry_value": 1558.6726285484922,
+      "current_price": 813.6199951171875,
+      "peak_price": 813.6199951171875,
+      "volume_spiked": false,
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-29",
+      "entry_date": "2026-12-29T21:27:11.382827",
+      "sps_score": 50.92700511999397,
       "short_float_pct": 0,
       "float_shares_m": 0,
       "dtc": 0
@@ -1429,6 +1445,10 @@
     {
       "date": "2026-12-28",
       "equity": 8357.380829073754
+    },
+    {
+      "date": "2026-12-29",
+      "equity": 8327.249413164016
     }
   ]
 }
