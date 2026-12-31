@@ -1,17 +1,17 @@
 {
   "initial_capital": 10000.0,
-  "cash": 5578.442361469686,
+  "cash": 3904.9096530287807,
   "open_positions": {
     "AMD": {
       "ticker": "AMD",
       "entry_price": 480.5899963378906,
       "shares": 3.4075564548644874,
       "entry_value": 1637.6375441644796,
-      "current_price": 472.8500061035156,
+      "current_price": 465.760009765625,
       "peak_price": 484.1300048828125,
       "volume_spiked": false,
-      "trading_days_held": 6,
-      "last_update_date": "2026-12-30",
+      "trading_days_held": 7,
+      "last_update_date": "2026-12-31",
       "entry_date": "2026-12-23T20:06:19.783987",
       "sps_score": 18.36633543293967,
       "short_float_pct": 0,
@@ -23,13 +23,29 @@
       "entry_price": 705.1599731445312,
       "shares": 3.3903810526812492,
       "entry_value": 2390.7610120584372,
-      "current_price": 705.1599731445312,
+      "current_price": 703.2000122070312,
       "peak_price": 705.1599731445312,
       "volume_spiked": false,
-      "trading_days_held": 1,
-      "last_update_date": "2026-12-30",
+      "trading_days_held": 2,
+      "last_update_date": "2026-12-31",
       "entry_date": "2026-12-30T20:51:20.201851",
       "sps_score": 9.535932258761168,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0
+    },
+    "V": {
+      "ticker": "V",
+      "entry_price": 434.2749938964844,
+      "shares": 3.853624389986903,
+      "entry_value": 1673.5327084409057,
+      "current_price": 434.2749938964844,
+      "peak_price": 434.2749938964844,
+      "volume_spiked": false,
+      "trading_days_held": 1,
+      "last_update_date": "2026-12-31",
+      "entry_date": "2026-12-31T21:00:02.899533",
+      "sps_score": 16.455403505120294,
       "short_float_pct": 0,
       "float_shares_m": 0,
       "dtc": 0
@@ -1657,6 +1673,10 @@
     {
       "date": "2026-12-30",
       "equity": 9580.46646400887
+    },
+    {
+      "date": "2026-12-31",
+      "equity": 9549.661886796232
     }
   ]
 }
