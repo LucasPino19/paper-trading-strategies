@@ -10,8 +10,8 @@
       "current_price": 662.52001953125,
       "peak_price": 680.8400268554688,
       "volume_spiked": false,
-      "trading_days_held": 4,
-      "last_update_date": "2026-12-31",
+      "trading_days_held": 5,
+      "last_update_date": "2027-01-01",
       "entry_date": "2026-12-25T23:08:04.092903",
       "sps_score": 23.765893602986715,
       "short_float_pct": 0,
@@ -26,8 +26,8 @@
       "current_price": 797.02001953125,
       "peak_price": 813.6199951171875,
       "volume_spiked": false,
-      "trading_days_held": 3,
-      "last_update_date": "2026-12-31",
+      "trading_days_held": 4,
+      "last_update_date": "2027-01-01",
       "entry_date": "2026-12-29T23:51:51.143357",
       "sps_score": 7.620373789232949,
       "short_float_pct": 0,
@@ -42,8 +42,8 @@
       "current_price": 389.989990234375,
       "peak_price": 389.989990234375,
       "volume_spiked": false,
-      "trading_days_held": 1,
-      "last_update_date": "2026-12-31",
+      "trading_days_held": 2,
+      "last_update_date": "2027-01-01",
       "entry_date": "2026-12-31T23:49:14.468835",
       "sps_score": 23.415809402072966,
       "short_float_pct": 0,
@@ -1982,6 +1982,10 @@
     },
     {
       "date": "2026-12-31",
+      "equity": 10203.618576044884
+    },
+    {
+      "date": "2027-01-01",
       "equity": 10203.618576044884
     }
   ]
