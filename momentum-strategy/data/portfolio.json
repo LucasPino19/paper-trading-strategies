@@ -1,17 +1,17 @@
 {
   "initial_capital": 10000.0,
-  "cash": 3797.0861676136687,
+  "cash": 2657.960317329568,
   "open_positions": {
     "NVDA": {
       "ticker": "NVDA",
       "entry_price": 134.9949951171875,
       "shares": 17.649505941081202,
       "entry_value": 2382.5949683370286,
-      "current_price": 134.74000549316406,
+      "current_price": 134.85000610351562,
       "peak_price": 141.85000610351562,
       "volume_spiked": false,
-      "trading_days_held": 8,
-      "last_update_date": "2026-12-31",
+      "trading_days_held": 9,
+      "last_update_date": "2027-01-01",
       "entry_date": "2026-12-22T20:29:27.590481",
       "sps_score": 97.81070798567049,
       "short_float_pct": 0,
@@ -23,13 +23,29 @@
       "entry_price": 25.71500015258789,
       "shares": 64.85772770520772,
       "entry_value": 1667.8164778359203,
-      "current_price": 25.639999389648438,
+      "current_price": 25.649999618530273,
       "peak_price": 27.68000030517578,
       "volume_spiked": false,
-      "trading_days_held": 8,
-      "last_update_date": "2026-12-31",
+      "trading_days_held": 9,
+      "last_update_date": "2027-01-01",
       "entry_date": "2026-12-22T20:29:27.673064",
       "sps_score": 75.5183420228518,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0
+    },
+    "PLTR": {
+      "ticker": "PLTR",
+      "entry_price": 210.5399932861328,
+      "shares": 5.410496279136763,
+      "entry_value": 1139.1258502841006,
+      "current_price": 210.5399932861328,
+      "peak_price": 210.5399932861328,
+      "volume_spiked": false,
+      "trading_days_held": 1,
+      "last_update_date": "2027-01-01",
+      "entry_date": "2027-01-01T21:25:32.521738",
+      "sps_score": 56.16127050476627,
       "short_float_pct": 0,
       "float_shares_m": 0,
       "dtc": 0
@@ -2079,6 +2095,10 @@
     {
       "date": "2026-12-31",
       "equity": 7838.132793842093
+    },
+    {
+      "date": "2027-01-01",
+      "equity": 7840.722842389822
     }
   ]
 }
