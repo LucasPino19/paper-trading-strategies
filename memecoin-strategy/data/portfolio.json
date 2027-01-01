@@ -8,11 +8,11 @@
       "entry_price": 0.24415,
       "shares": 19220.516349223435,
       "entry_value": 4746.054937114127,
-      "current_price": 0.281356,
+      "current_price": 0.267941,
       "peak_price": 0.281356,
       "entry_date": "2026-12-21T01:12:42.150742",
-      "trading_days_held": 10,
-      "last_update_date": "2026-12-31",
+      "trading_days_held": 11,
+      "last_update_date": "2027-01-01",
       "momentum_7d": 4.6373
     },
     "bianrensheng": {
@@ -21,11 +21,11 @@
       "entry_price": 0.556611,
       "shares": 9417.659699307074,
       "entry_value": 5241.972982891009,
-      "current_price": 0.613884,
+      "current_price": 0.585955,
       "peak_price": 0.613884,
       "entry_date": "2026-12-28T02:05:33.840979",
-      "trading_days_held": 3,
-      "last_update_date": "2026-12-31",
+      "trading_days_held": 4,
+      "last_update_date": "2027-01-01",
       "momentum_7d": 13.8906
     },
     "comedian": {
@@ -34,11 +34,11 @@
       "entry_price": 0.053084,
       "shares": 98748.643336806,
       "entry_value": 5241.972982891009,
-      "current_price": 0.099492,
+      "current_price": 0.091585,
       "peak_price": 0.099492,
       "entry_date": "2026-12-28T02:05:33.840979",
-      "trading_days_held": 3,
-      "last_update_date": "2026-12-31",
+      "trading_days_held": 4,
+      "last_update_date": "2027-01-01",
       "momentum_7d": 13.973
     },
     "cash-cat": {
@@ -50,8 +50,8 @@
       "current_price": 0.051635,
       "peak_price": 0.051635,
       "entry_date": "2026-12-28T02:05:33.840979",
-      "trading_days_held": 3,
-      "last_update_date": "2026-12-31",
+      "trading_days_held": 4,
+      "last_update_date": "2027-01-01",
       "momentum_7d": 1.5065
     }
   },
@@ -2115,6 +2115,10 @@
     {
       "date": "2026-12-31",
       "equity": 26255.831210558044
+    },
+    {
+      "date": "2027-01-01",
+      "equity": 24954.15664312714
     }
   ],
   "last_rebalance": "2026-52"
