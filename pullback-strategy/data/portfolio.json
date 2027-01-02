@@ -1,33 +1,17 @@
 {
   "initial_capital": 10000.0,
-  "cash": 3328.429556146696,
+  "cash": 6416.224764176375,
   "open_positions": {
-    "V": {
-      "ticker": "V",
-      "entry_price": 409.3999938964844,
-      "shares": 7.110803420852798,
-      "entry_value": 2911.1628770962357,
-      "current_price": 434.24,
-      "peak_price": 447.4100036621094,
-      "volume_spiked": false,
-      "trading_days_held": 29,
-      "last_update_date": "2027-01-01",
-      "entry_date": "2026-11-24T05:27:06.242580",
-      "sps_score": 32.31408776639801,
-      "short_float_pct": 0,
-      "float_shares_m": 0,
-      "dtc": 0
-    },
     "MA": {
       "ticker": "MA",
       "entry_price": 645.77001953125,
       "shares": 3.155634285169461,
       "entry_value": 2037.8140139673649,
-      "current_price": 663.6,
+      "current_price": 663.5999755859375,
       "peak_price": 685.49,
       "volume_spiked": false,
-      "trading_days_held": 11,
-      "last_update_date": "2027-01-01",
+      "trading_days_held": 12,
+      "last_update_date": "2027-01-02",
       "entry_date": "2026-12-18T00:54:42.730729",
       "sps_score": 30.13586032524905,
       "short_float_pct": 0,
@@ -39,11 +23,11 @@
       "entry_price": 731.47998046875,
       "shares": 1.9501146276936236,
       "entry_value": 1426.4698097771554,
-      "current_price": 723.41,
+      "current_price": 723.4099731445312,
       "peak_price": 740.23,
       "volume_spiked": false,
-      "trading_days_held": 9,
-      "last_update_date": "2027-01-01",
+      "trading_days_held": 10,
+      "last_update_date": "2027-01-02",
       "entry_date": "2026-12-22T02:49:18.878304",
       "sps_score": 37.1990475146323,
       "short_float_pct": 0,
@@ -381,6 +365,28 @@
       "pnl": -364.1063177456849,
       "pnl_pct": -0.14526844579092926,
       "exit_reason": "Stop loss: -14.5%"
+    },
+    {
+      "ticker": "V",
+      "entry_price": 409.3999938964844,
+      "shares": 7.110803420852798,
+      "entry_value": 2911.1628770962357,
+      "current_price": 434.239990234375,
+      "peak_price": 447.4100036621094,
+      "volume_spiked": false,
+      "trading_days_held": 30,
+      "last_update_date": "2027-01-02",
+      "entry_date": "2026-11-24T05:27:06.242580",
+      "sps_score": 32.31408776639801,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0,
+      "exit_price": 434.239990234375,
+      "exit_date": "2027-01-02T02:07:55.043246",
+      "proceeds": 3087.795208029679,
+      "pnl": 176.63233093344343,
+      "pnl_pct": 0.06067414926286325,
+      "exit_reason": "Stop de tiempo: 30d \u2014 +6.1%"
     }
   ],
   "equity_history": [
@@ -991,6 +997,10 @@
     {
       "date": "2027-01-01",
       "equity": 9921.036168076113
+    },
+    {
+      "date": "2027-01-02",
+      "equity": 9921.035969221579
     }
   ]
 }
