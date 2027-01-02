@@ -1,35 +1,19 @@
 {
   "initial_capital": 10000.0,
-  "cash": 5425.003674937286,
+  "cash": 7570.075863412498,
   "open_positions": {
-    "AMZN": {
-      "ticker": "AMZN",
-      "entry_price": 255.38999938964844,
-      "shares": 8.468236907694706,
-      "entry_value": 2162.7030186875495,
-      "current_price": 270.02,
-      "peak_price": 274.21,
+    "AAPL": {
+      "ticker": "AAPL",
+      "entry_price": 337.3299865722656,
+      "shares": 4.824655877821075,
+      "entry_value": 1627.5011024811856,
+      "current_price": 337.3299865722656,
+      "peak_price": 337.3299865722656,
       "volume_spiked": false,
-      "trading_days_held": 29,
-      "last_update_date": "2027-01-01",
-      "entry_date": "2026-11-24T05:26:59.929184",
-      "sps_score": 24.942366608223633,
-      "short_float_pct": 0,
-      "float_shares_m": 0,
-      "dtc": 0
-    },
-    "GLD": {
-      "ticker": "GLD",
-      "entry_price": 333.0199890136719,
-      "shares": 4.545949681774606,
-      "entry_value": 1513.8921130812844,
-      "current_price": 326.88,
-      "peak_price": 352.7099914550781,
-      "volume_spiked": false,
-      "trading_days_held": 29,
-      "last_update_date": "2027-01-01",
-      "entry_date": "2026-11-24T05:26:59.987580",
-      "sps_score": 20.59238527365197,
+      "trading_days_held": 1,
+      "last_update_date": "2027-01-02",
+      "entry_date": "2027-01-02T02:08:04.414667",
+      "sps_score": 21.551237951921152,
       "short_float_pct": 0,
       "float_shares_m": 0,
       "dtc": 0
@@ -541,6 +525,50 @@
       "pnl": 172.79502046201856,
       "pnl_pct": 0.10966498847095149,
       "exit_reason": "Trailing stop: 11.0% final"
+    },
+    {
+      "ticker": "AMZN",
+      "entry_price": 255.38999938964844,
+      "shares": 8.468236907694706,
+      "entry_value": 2162.7030186875495,
+      "current_price": 270.0199890136719,
+      "peak_price": 274.21,
+      "volume_spiked": false,
+      "trading_days_held": 30,
+      "last_update_date": "2027-01-02",
+      "entry_date": "2026-11-24T05:26:59.929184",
+      "sps_score": 24.942366608223633,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0,
+      "exit_price": 270.0199890136719,
+      "exit_date": "2027-01-02T02:08:04.562811",
+      "proceeds": 2286.593236780895,
+      "pnl": 123.89021809334554,
+      "pnl_pct": 0.057284896272318114,
+      "exit_reason": "Stop de tiempo: 30d \u2014 +5.7%"
+    },
+    {
+      "ticker": "GLD",
+      "entry_price": 333.0199890136719,
+      "shares": 4.545949681774606,
+      "entry_value": 1513.8921130812844,
+      "current_price": 326.8800048828125,
+      "peak_price": 352.7099914550781,
+      "volume_spiked": false,
+      "trading_days_held": 30,
+      "last_update_date": "2027-01-02",
+      "entry_date": "2026-11-24T05:26:59.987580",
+      "sps_score": 20.59238527365197,
+      "short_float_pct": 0,
+      "float_shares_m": 0,
+      "dtc": 0,
+      "exit_price": 326.8800048828125,
+      "exit_date": "2027-01-02T02:08:04.564380",
+      "proceeds": 1485.980054175503,
+      "pnl": -27.91205890578135,
+      "pnl_pct": -0.01843728404725673,
+      "exit_reason": "Stop de tiempo: 30d \u2014 -1.8%"
     }
   ],
   "equity_history": [
@@ -1151,6 +1179,10 @@
     {
       "date": "2027-01-01",
       "equity": 9197.577036731493
+    },
+    {
+      "date": "2027-01-02",
+      "equity": 9197.576965893684
     }
   ]
 }
