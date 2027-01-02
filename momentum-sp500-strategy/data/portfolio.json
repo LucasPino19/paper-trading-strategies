@@ -7,264 +7,264 @@
       "entry_price": 516.0999755859375,
       "shares": 0.6920259948574328,
       "entry_value": 2918.8832589579183,
-      "current_price": 473.04998779296875,
+      "current_price": 466.3699951171875,
       "peak_price": 649.4199829101562,
       "entry_date": "2026-05-31T16:47:53.987437",
-      "trading_days_held": 150,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 151,
+      "last_update_date": "2027-01-02"
     },
     "DELL": {
       "ticker": "DELL",
       "entry_price": 456.010009765625,
       "shares": 0.9109608797970813,
       "entry_value": 451.166805013353,
-      "current_price": 359.3599853515625,
+      "current_price": 357.6000061035156,
       "peak_price": 588.4000244140625,
       "entry_date": "2026-09-01T00:47:02.771580",
-      "trading_days_held": 84,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 85,
+      "last_update_date": "2027-01-02"
     },
     "VLO": {
       "ticker": "VLO",
       "entry_price": 358.9200134277344,
       "shares": 0.8726418820623915,
       "entry_value": 408.86262990873854,
-      "current_price": 375.1400146484375,
+      "current_price": 378.54998779296875,
       "peak_price": 456.4599914550781,
       "entry_date": "2026-09-01T00:47:02.771580",
-      "trading_days_held": 84,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 85,
+      "last_update_date": "2027-01-02"
     },
     "STX": {
       "ticker": "STX",
       "entry_price": 828.3800048828125,
       "shares": 0.539686239567035,
       "entry_value": 467.1876149918212,
-      "current_price": 606.5800170898438,
+      "current_price": 599.9299926757812,
       "peak_price": 945.5700073242188,
       "entry_date": "2026-09-01T00:47:02.771580",
-      "trading_days_held": 84,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 85,
+      "last_update_date": "2027-01-02"
     },
     "HPE": {
       "ticker": "HPE",
       "entry_price": 52.2400016784668,
       "shares": 6.621417829952654,
       "entry_value": 408.8543470599592,
-      "current_price": 49.439998626708984,
+      "current_price": 48.689998626708984,
       "peak_price": 71.0,
       "entry_date": "2026-09-01T00:47:02.771580",
-      "trading_days_held": 84,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 85,
+      "last_update_date": "2027-01-02"
     },
     "CRWD": {
       "ticker": "CRWD",
       "entry_price": 262.739990234375,
       "shares": 1.2030976886313858,
       "entry_value": 441.21439625237053,
-      "current_price": 263.1300048828125,
+      "current_price": 269.57000732421875,
       "peak_price": 278.8599853515625,
       "entry_date": "2026-10-01T00:50:01.029513",
-      "trading_days_held": 64,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 65,
+      "last_update_date": "2027-01-02"
     },
     "WDC": {
       "ticker": "WDC",
       "entry_price": 453.4800109863281,
       "shares": 0.9278467253102808,
       "entry_value": 462.5838503134632,
-      "current_price": 352.82000732421875,
+      "current_price": 346.04998779296875,
       "peak_price": 462.55999755859375,
       "entry_date": "2026-10-01T00:50:01.029513",
-      "trading_days_held": 64,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 65,
+      "last_update_date": "2027-01-02"
     },
     "MPC": {
       "ticker": "MPC",
       "entry_price": 392.0299987792969,
       "shares": 0.8703450513652033,
       "entry_value": 461.89649429334105,
-      "current_price": 376.1300048828125,
+      "current_price": 379.1199951171875,
       "peak_price": 478.07000732421875,
       "entry_date": "2026-10-01T00:50:01.029513",
-      "trading_days_held": 64,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 65,
+      "last_update_date": "2027-01-02"
     },
     "CRL": {
       "ticker": "CRL",
       "entry_price": 338.5400085449219,
       "shares": 0.9080045752867435,
       "entry_value": 354.0226792895255,
-      "current_price": 360.5299987792969,
+      "current_price": 358.5899963378906,
       "peak_price": 363.489990234375,
       "entry_date": "2026-11-03T03:04:52.827896",
-      "trading_days_held": 43,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 44,
+      "last_update_date": "2027-01-02"
     },
     "APA": {
       "ticker": "APA",
       "entry_price": 48.81999969482422,
       "shares": 7.62195302921157,
       "entry_value": 391.96544047010815,
-      "current_price": 42.95000076293945,
+      "current_price": 42.63999938964844,
       "peak_price": 48.81999969482422,
       "entry_date": "2026-11-03T03:04:52.827896",
-      "trading_days_held": 43,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 44,
+      "last_update_date": "2027-01-02"
     },
     "LITE": {
       "ticker": "LITE",
       "entry_price": 684.4000244140625,
       "shares": 0.527655747957267,
       "entry_value": 380.16331636802397,
-      "current_price": 620.4099731445312,
+      "current_price": 605.4400024414062,
       "peak_price": 699.4199829101562,
       "entry_date": "2026-11-03T03:04:52.827896",
-      "trading_days_held": 43,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 44,
+      "last_update_date": "2027-01-02"
     },
     "MU": {
       "ticker": "MU",
       "entry_price": 833.5900268554688,
       "shares": 0.4688535163067063,
       "entry_value": 384.0939592778342,
-      "current_price": 698.219970703125,
+      "current_price": 680.030029296875,
       "peak_price": 859.8099975585938,
       "entry_date": "2026-11-03T03:04:52.827896",
-      "trading_days_held": 43,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 44,
+      "last_update_date": "2027-01-02"
     },
     "VTRS": {
       "ticker": "VTRS",
       "entry_price": 18.670000076293945,
       "shares": 17.12148922859833,
       "entry_value": 383.7563736603719,
-      "current_price": 19.1200008392334,
+      "current_price": 19.049999237060547,
       "peak_price": 21.059999465942383,
       "entry_date": "2026-11-03T03:04:52.827896",
-      "trading_days_held": 43,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 44,
+      "last_update_date": "2027-01-02"
     },
     "PSX": {
       "ticker": "PSX",
       "entry_price": 275.0400085449219,
       "shares": 1.2584103559082809,
       "entry_value": 350.8013522530037,
-      "current_price": 260.1400146484375,
+      "current_price": 260.2799987792969,
       "peak_price": 275.0400085449219,
       "entry_date": "2026-11-03T03:04:52.827896",
-      "trading_days_held": 43,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 44,
+      "last_update_date": "2027-01-02"
     },
     "SNDK": {
       "ticker": "SNDK",
       "entry_price": 1075.0799560546875,
       "shares": 3.8265678169721493,
       "entry_value": 676.5654457830542,
-      "current_price": 85.55000305175781,
+      "current_price": 83.7699966430664,
       "peak_price": 1126.52001953125,
       "entry_date": "2026-11-03T03:04:52.827896",
-      "trading_days_held": 43,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 44,
+      "last_update_date": "2027-01-02"
     },
     "TXN": {
       "ticker": "TXN",
       "entry_price": 302.0199890136719,
       "shares": 1.1403194361558873,
       "entry_value": 363.61817992917963,
-      "current_price": 287.0799865722656,
+      "current_price": 283.6199951171875,
       "peak_price": 312.489990234375,
       "entry_date": "2026-11-03T03:04:52.827896",
-      "trading_days_held": 43,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 44,
+      "last_update_date": "2027-01-02"
     },
     "OKTA": {
       "ticker": "OKTA",
       "entry_price": 216.1999969482422,
       "shares": 1.2885765970765672,
       "entry_value": 311.6534989223575,
-      "current_price": 254.0500030517578,
+      "current_price": 248.97000122070312,
       "peak_price": 254.0500030517578,
       "entry_date": "2026-12-01T10:10:24.508278",
-      "trading_days_held": 23,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 24,
+      "last_update_date": "2027-01-02"
     },
     "ROIV": {
       "ticker": "ROIV",
       "entry_price": 42.630001068115234,
       "shares": 7.679166789056781,
       "entry_value": 327.3628884197256,
-      "current_price": 42.630001068115234,
-      "peak_price": 42.630001068115234,
+      "current_price": 42.75,
+      "peak_price": 42.75,
       "entry_date": "2027-01-01T02:06:44.541102",
-      "trading_days_held": 0,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 1,
+      "last_update_date": "2027-01-02"
     },
     "BE": {
       "ticker": "BE",
       "entry_price": 210.36000061035156,
       "shares": 1.5562031159435947,
       "entry_value": 327.3628884197256,
-      "current_price": 210.36000061035156,
+      "current_price": 205.5399932861328,
       "peak_price": 210.36000061035156,
       "entry_date": "2027-01-01T02:06:44.541102",
-      "trading_days_held": 0,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 1,
+      "last_update_date": "2027-01-02"
     },
     "SN": {
       "ticker": "SN",
       "entry_price": 244.3300018310547,
       "shares": 1.3398390945295582,
       "entry_value": 327.3628884197256,
-      "current_price": 244.3300018310547,
+      "current_price": 239.7100067138672,
       "peak_price": 244.3300018310547,
       "entry_date": "2027-01-01T02:06:44.541102",
-      "trading_days_held": 0,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 1,
+      "last_update_date": "2027-01-02"
     },
     "PANW": {
       "ticker": "PANW",
       "entry_price": 522.9199829101562,
       "shares": 0.6260286451435351,
       "entry_value": 327.3628884197256,
-      "current_price": 522.9199829101562,
+      "current_price": 514.1699829101562,
       "peak_price": 522.9199829101562,
       "entry_date": "2027-01-01T02:06:44.541102",
-      "trading_days_held": 0,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 1,
+      "last_update_date": "2027-01-02"
     },
     "TGT": {
       "ticker": "TGT",
       "entry_price": 158.41000366210938,
       "shares": 2.0665543895699603,
       "entry_value": 327.3628884197256,
-      "current_price": 158.41000366210938,
+      "current_price": 156.9499969482422,
       "peak_price": 158.41000366210938,
       "entry_date": "2027-01-01T02:06:44.541102",
-      "trading_days_held": 0,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 1,
+      "last_update_date": "2027-01-02"
     },
     "HUM": {
       "ticker": "HUM",
       "entry_price": 442.2300109863281,
       "shares": 0.7402548001877834,
       "entry_value": 327.3628884197256,
-      "current_price": 442.2300109863281,
+      "current_price": 439.6000061035156,
       "peak_price": 442.2300109863281,
       "entry_date": "2027-01-01T02:06:44.541102",
-      "trading_days_held": 0,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 1,
+      "last_update_date": "2027-01-02"
     },
     "FTNT": {
       "ticker": "FTNT",
       "entry_price": 214.82000732421875,
       "shares": 1.5238938518685117,
       "entry_value": 327.3628884197256,
-      "current_price": 214.82000732421875,
+      "current_price": 213.6699981689453,
       "peak_price": 214.82000732421875,
       "entry_date": "2027-01-01T02:06:44.541102",
-      "trading_days_held": 0,
-      "last_update_date": "2027-01-01"
+      "trading_days_held": 1,
+      "last_update_date": "2027-01-02"
     }
   },
   "closed_trades": [
@@ -1536,6 +1536,10 @@
     {
       "date": "2027-01-01",
       "equity": 7858.5822554876395
+    },
+    {
+      "date": "2027-01-02",
+      "equity": 7786.22402805723
     }
   ],
   "last_rebalance": "2027-01"
